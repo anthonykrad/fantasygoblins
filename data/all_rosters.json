@@ -205,8 +205,8 @@
     "pos": "RB",
     "pro": "KC",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "ACTIVE",
+    "injured": false
   },
   {
     "fteam": "Team Josh",
@@ -238,7 +238,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -293,8 +293,8 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Team Josh",
@@ -436,7 +436,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -612,7 +612,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -711,7 +711,7 @@
     "pos": "RB",
     "pro": "NYG",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -722,8 +722,8 @@
     "pos": "TE",
     "pro": "CHI",
     "slot": "TE",
-    "status": "DOUBTFUL",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -1261,7 +1261,7 @@
     "pos": "QB",
     "pro": "NO",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1305,8 +1305,8 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "She sung Al",
@@ -1437,7 +1437,7 @@
     "pos": "WR",
     "pro": "WSH",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1463,7 +1463,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4374302,
     "name": "Amon-Ra St. Brown",
@@ -1474,7 +1474,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4241389,
     "name": "CeeDee Lamb",
@@ -1485,7 +1485,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4427366,
     "name": "Breece Hall",
@@ -1496,7 +1496,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 3916387,
     "name": "Lamar Jackson",
@@ -1507,7 +1507,7 @@
     "injured": true
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4596448,
     "name": "Bucky Irving",
@@ -1518,7 +1518,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4569173,
     "name": "Rhamondre Stevenson",
@@ -1529,7 +1529,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 3953687,
     "name": "Brandon Aubrey",
@@ -1540,7 +1540,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 15847,
     "name": "Travis Kelce",
@@ -1551,7 +1551,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4426385,
     "name": "Zach Charbonnet",
@@ -1562,7 +1562,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 3045147,
     "name": "James Conner",
@@ -1573,7 +1573,7 @@
     "injured": true
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 2577417,
     "name": "Dak Prescott",
@@ -1584,7 +1584,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": -16030,
     "name": "Jaguars D/ST",
@@ -1595,7 +1595,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 5083076,
     "name": "Harold Fannin Jr.",
@@ -1606,7 +1606,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4360438,
     "name": "Brandon Aiyuk",
@@ -1617,7 +1617,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4372016,
     "name": "Jaylen Waddle",
@@ -1628,7 +1628,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": 4685512,
     "name": "Jadarian Price",
@@ -1639,7 +1639,7 @@
     "injured": false
   },
   {
-    "fteam": "Step up 4",
+    "fteam": "Negativity ",
     "fteam_id": 16,
     "pid": -16006,
     "name": "Cowboys D/ST",
@@ -1789,8 +1789,8 @@
     "pos": "QB",
     "pro": "CLE",
     "slot": "QB",
-    "status": "ACTIVE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Chase Bank",

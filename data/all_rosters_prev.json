@@ -227,8 +227,8 @@
     "pos": "WR",
     "pro": "CIN",
     "slot": "WR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Team Josh",
@@ -391,7 +391,7 @@
     "name": "Travis Etienne Jr.",
     "pos": "RB",
     "pro": "NO",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -501,7 +501,7 @@
     "name": "Tetairoa McMillan",
     "pos": "WR",
     "pro": "CAR",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -920,7 +920,7 @@
     "pos": "WR",
     "pro": "NE",
     "slot": "BE",
-    "status": "OUT",
+    "status": "INJURY_RESERVE",
     "injured": true
   },
   {
@@ -1304,7 +1304,7 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "pro": "LV",
-    "slot": "TE",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1399,17 +1399,6 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": 4428718,
-    "name": "Tre Tucker",
-    "pos": "WR",
-    "pro": "LV",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "She sung Al",
-    "fteam_id": 15,
     "pid": 3916433,
     "name": "Jakobi Meyers",
     "pos": "WR",
@@ -1459,6 +1448,17 @@
     "pos": "K",
     "pro": "NYG",
     "slot": "K",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "She sung Al",
+    "fteam_id": 15,
+    "pid": 4429086,
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "pro": "LV",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1762,17 +1762,6 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 2991662,
-    "name": "Mack Hollins",
-    "pos": "WR",
-    "pro": "NE",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 4819231,
     "name": "Kaleb Johnson",
     "pos": "RB",
@@ -1823,6 +1812,17 @@
     "pro": "SF",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4879194,
+    "name": "Josh Cameron",
+    "pos": "WR",
+    "pro": "JAX",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   }
 ]
