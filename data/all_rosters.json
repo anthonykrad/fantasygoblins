@@ -40,8 +40,8 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "IM HIM",
@@ -194,7 +194,7 @@
     "pos": "RB",
     "pro": "BUF",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -238,7 +238,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -436,8 +436,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "JALEN, this is for you❤️",
@@ -634,7 +634,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -711,8 +711,8 @@
     "pos": "RB",
     "pro": "NYG",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -854,7 +854,7 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -931,7 +931,7 @@
     "pos": "WR",
     "pro": "PIT",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -975,8 +975,8 @@
     "pos": "WR",
     "pro": "JAX",
     "slot": "IR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1007,7 +1007,7 @@
     "name": "Malik Nabers",
     "pos": "WR",
     "pro": "NYG",
-    "slot": "WR",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1080,21 +1080,21 @@
   {
     "fteam": "Till The Fat Lady Sings ",
     "fteam_id": 13,
-    "pid": 4870795,
-    "name": "Makai Lemon",
+    "pid": 4682648,
+    "name": "Malachi Fields",
     "pos": "WR",
-    "pro": "PHI",
-    "slot": "BE",
+    "pro": "NYG",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
   {
     "fteam": "Till The Fat Lady Sings ",
     "fteam_id": 13,
-    "pid": 4682648,
-    "name": "Malachi Fields",
-    "pos": "WR",
-    "pro": "NYG",
+    "pid": 3052587,
+    "name": "Baker Mayfield",
+    "pos": "QB",
+    "pro": "TB",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1327,7 +1327,7 @@
     "pos": "RB",
     "pro": "HOU",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1415,7 +1415,7 @@
     "pos": "WR",
     "pro": "JAX",
     "slot": "RB/WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1443,17 +1443,6 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": 4367209,
-    "name": "Greg Dulcich",
-    "pos": "TE",
-    "pro": "MIA",
-    "slot": "TE",
-    "status": "QUESTIONABLE",
-    "injured": false
-  },
-  {
-    "fteam": "She sung Al",
-    "fteam_id": 15,
     "pid": -16004,
     "name": "Bengals D/ST",
     "pos": "D/ST",
@@ -1465,11 +1454,22 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": 3116389,
-    "name": "Samaje Perine",
+    "pid": 4040761,
+    "name": "Devin Singletary",
     "pos": "RB",
-    "pro": "CIN",
+    "pro": "NYG",
     "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "She sung Al",
+    "fteam_id": 15,
+    "pid": 4243331,
+    "name": "Cade Otton",
+    "pos": "TE",
+    "pro": "TB",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1613,7 +1613,7 @@
     "pos": "TE",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1679,7 +1679,7 @@
     "pos": "RB",
     "pro": "PHI",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {

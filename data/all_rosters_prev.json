@@ -24,17 +24,6 @@
   {
     "fteam": "IM HIM",
     "fteam_id": 1,
-    "pid": 4678008,
-    "name": "Jonathon Brooks",
-    "pos": "RB",
-    "pro": "CAR",
-    "slot": "IR",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
     "pid": 4880281,
     "name": "Jordyn Tyson",
     "pos": "WR",
@@ -160,7 +149,7 @@
     "name": "Kenny Gainwell",
     "pos": "RB",
     "pro": "TB",
-    "slot": "RB",
+    "slot": "IR",
     "status": "INJURY_RESERVE",
     "injured": true
   },
@@ -187,6 +176,17 @@
     "injured": false
   },
   {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4038815,
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "pro": "PIT",
+    "slot": "RB",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
     "fteam": "Team Josh",
     "fteam_id": 9,
     "pid": 4379399,
@@ -194,7 +194,7 @@
     "pos": "RB",
     "pro": "BUF",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -238,7 +238,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -893,12 +893,12 @@
   {
     "fteam": "Putt putt Winner 2x CHAMP",
     "fteam_id": 12,
-    "pid": 4430539,
-    "name": "Brenton Strange",
+    "pid": 3046439,
+    "name": "Hunter Henry",
     "pos": "TE",
-    "pro": "JAX",
+    "pro": "NE",
     "slot": "TE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -931,7 +931,7 @@
     "pos": "WR",
     "pro": "PIT",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1018,7 +1018,7 @@
     "name": "Dalton Kincaid",
     "pos": "TE",
     "pro": "BUF",
-    "slot": "BE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1029,7 +1029,7 @@
     "name": "Chig Okonkwo",
     "pos": "TE",
     "pro": "WSH",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1195,7 +1195,7 @@
     "pos": "QB",
     "pro": "LAR",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1217,7 +1217,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1272,7 +1272,7 @@
     "pos": "TE",
     "pro": "CAR",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1646,7 +1646,7 @@
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1762,17 +1762,6 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 3124679,
-    "name": "Jason Sanders",
-    "pos": "K",
-    "pro": "NYJ",
-    "slot": "K",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": -16025,
     "name": "49ers D/ST",
     "pos": "D/ST",
@@ -1833,6 +1822,17 @@
     "pos": "RB",
     "pro": "CLE",
     "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 17372,
+    "name": "Chris Boswell",
+    "pos": "K",
+    "pro": "PIT",
+    "slot": "K",
     "status": "ACTIVE",
     "injured": false
   }
