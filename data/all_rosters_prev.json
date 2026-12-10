@@ -17,7 +17,7 @@
     "name": "Jayden Daniels",
     "pos": "QB",
     "pro": "WSH",
-    "slot": "QB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -28,7 +28,7 @@
     "name": "Jordyn Tyson",
     "pos": "WR",
     "pro": "NO",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -39,9 +39,9 @@
     "name": "Bhayshul Tuten",
     "pos": "RB",
     "pro": "JAX",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "RB",
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "IM HIM",
@@ -50,7 +50,7 @@
     "name": "Seahawks D/ST",
     "pos": "D/ST",
     "pro": "SEA",
-    "slot": "BE",
+    "slot": "D/ST",
     "status": null,
     "injured": false
   },
@@ -61,7 +61,7 @@
     "name": "Josh Downs",
     "pos": "WR",
     "pro": "KC",
-    "slot": "WR",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -72,7 +72,7 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "pro": "TEN",
-    "slot": "RB/WR",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -94,7 +94,7 @@
     "name": "Jonathan Taylor",
     "pos": "RB",
     "pro": "IND",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -105,7 +105,7 @@
     "name": "C.J. Stroud",
     "pos": "QB",
     "pro": "HOU",
-    "slot": "BE",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -116,7 +116,7 @@
     "name": "Chris Rodriguez Jr.",
     "pos": "RB",
     "pro": "JAX",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -127,7 +127,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "pro": "BAL",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -149,19 +149,8 @@
     "name": "Buccaneers D/ST",
     "pos": "D/ST",
     "pro": "TB",
-    "slot": "D/ST",
+    "slot": "BE",
     "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
-    "pid": 4038815,
-    "name": "Rico Dowdle",
-    "pos": "RB",
-    "pro": "PIT",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -204,9 +193,9 @@
     "name": "Tee Higgins",
     "pos": "WR",
     "pro": "CIN",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "WR",
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Team Josh",
@@ -347,7 +336,7 @@
     "name": "Keenan Allen",
     "pos": "WR",
     "pro": "SF",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -358,7 +347,7 @@
     "name": "Trey McBride",
     "pos": "TE",
     "pro": "ARI",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -369,7 +358,7 @@
     "name": "Travis Etienne Jr.",
     "pos": "RB",
     "pro": "NO",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -402,7 +391,7 @@
     "name": "Jordan Love",
     "pos": "QB",
     "pro": "GB",
-    "slot": "BE",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -414,8 +403,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "JALEN, this is for you❤️",
@@ -468,7 +457,7 @@
     "name": "Ashton Jeanty",
     "pos": "RB",
     "pro": "LV",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -490,7 +479,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "pro": "JAX",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -512,7 +501,7 @@
     "name": "T.J. Hockenson",
     "pos": "TE",
     "pro": "MIN",
-    "slot": "BE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -689,8 +678,8 @@
     "pos": "RB",
     "pro": "NYG",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -908,7 +897,7 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "pro": "PIT",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -953,8 +942,8 @@
     "pos": "WR",
     "pro": "JAX",
     "slot": "IR",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1073,7 +1062,7 @@
     "name": "Makai Lemon",
     "pos": "WR",
     "pro": "PHI",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1084,7 +1073,7 @@
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "pro": "SEA",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1106,7 +1095,7 @@
     "name": "Rashee Rice",
     "pos": "WR",
     "pro": "KC",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1117,7 +1106,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1150,7 +1139,7 @@
     "name": "Aaron Jones Sr.",
     "pos": "RB",
     "pro": "MIN",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1183,7 +1172,7 @@
     "name": "Tucker Kraft",
     "pos": "TE",
     "pro": "GB",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1194,7 +1183,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "pro": "MIA",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1205,7 +1194,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "pro": "DAL",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1216,9 +1205,9 @@
     "name": "Omar Cooper Jr.",
     "pos": "WR",
     "pro": "NYJ",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "RB/WR",
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Mikeeee",
@@ -1238,7 +1227,7 @@
     "name": "Tyler Allgeier",
     "pos": "RB",
     "pro": "ARI",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1249,7 +1238,7 @@
     "name": "Darren Waller",
     "pos": "TE",
     "pro": "CAR",
-    "slot": "BE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1293,9 +1282,9 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "pro": "LV",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "TE",
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "She sung Al",
@@ -1421,22 +1410,11 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": -16004,
-    "name": "Bengals D/ST",
-    "pos": "D/ST",
-    "pro": "CIN",
-    "slot": "D/ST",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "She sung Al",
-    "fteam_id": 15,
     "pid": 4243331,
     "name": "Cade Otton",
     "pos": "TE",
     "pro": "TB",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1469,7 +1447,7 @@
     "name": "CeeDee Lamb",
     "pos": "WR",
     "pro": "DAL",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1480,7 +1458,7 @@
     "name": "Breece Hall",
     "pos": "RB",
     "pro": "NYJ",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1546,7 +1524,7 @@
     "name": "Zach Charbonnet",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1579,7 +1557,7 @@
     "name": "Jaguars D/ST",
     "pos": "D/ST",
     "pro": "JAX",
-    "slot": "BE",
+    "slot": "D/ST",
     "status": null,
     "injured": false
   },
@@ -1612,7 +1590,7 @@
     "name": "Jaylen Waddle",
     "pos": "WR",
     "pro": "DEN",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1623,7 +1601,7 @@
     "name": "Packers D/ST",
     "pos": "D/ST",
     "pro": "GB",
-    "slot": "D/ST",
+    "slot": "BE",
     "status": null,
     "injured": false
   },
