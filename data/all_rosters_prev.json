@@ -18,7 +18,7 @@
     "pos": "QB",
     "pro": "WSH",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -39,7 +39,7 @@
     "name": "Bhayshul Tuten",
     "pos": "RB",
     "pro": "JAX",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -171,7 +171,7 @@
     "name": "Sione Vaki",
     "pos": "RB",
     "pro": "DET",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -216,7 +216,7 @@
     "pos": "WR",
     "pro": "CIN",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -227,7 +227,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -420,17 +420,6 @@
   {
     "fteam": "JALEN, this is for you❤️",
     "fteam_id": 10,
-    "pid": 3126486,
-    "name": "Deebo Samuel Sr.",
-    "pos": "WR",
-    "pro": "SF",
-    "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
-  },
-  {
-    "fteam": "JALEN, this is for you❤️",
-    "fteam_id": 10,
     "pid": 4701936,
     "name": "Matthew Golden",
     "pos": "WR",
@@ -536,6 +525,17 @@
     "pro": "LV",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "JALEN, this is for you❤️",
+    "fteam_id": 10,
+    "pid": 2576336,
+    "name": "Ameer Abdullah",
+    "pos": "RB",
+    "pro": "JAX",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -809,7 +809,7 @@
     "name": "Javonte Williams",
     "pos": "RB",
     "pro": "DAL",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -820,7 +820,7 @@
     "name": "Ladd McConkey",
     "pos": "WR",
     "pro": "LAC",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -864,7 +864,7 @@
     "name": "Kyren Williams",
     "pos": "RB",
     "pro": "LAR",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1161,7 +1161,7 @@
     "name": "Aaron Jones Sr.",
     "pos": "RB",
     "pro": "MIN",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1183,7 +1183,7 @@
     "name": "Matthew Stafford",
     "pos": "QB",
     "pro": "LAR",
-    "slot": "BE",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1205,7 +1205,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "pro": "MIA",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1260,7 +1260,7 @@
     "name": "Sam Darnold",
     "pos": "QB",
     "pro": "SEA",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1333,17 +1333,6 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": 3116406,
-    "name": "Tyreek Hill",
-    "pos": "WR",
-    "pro": "FA",
-    "slot": "IR",
-    "status": "SUSPENSION",
-    "injured": false
-  },
-  {
-    "fteam": "She sung Al",
-    "fteam_id": 15,
     "pid": 4362238,
     "name": "Chase Brown",
     "pos": "RB",
@@ -1382,7 +1371,7 @@
     "pos": "WR",
     "pro": "JAX",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1399,23 +1388,12 @@
   {
     "fteam": "She sung Al",
     "fteam_id": 15,
-    "pid": 4243331,
-    "name": "Cade Otton",
-    "pos": "TE",
-    "pro": "TB",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "She sung Al",
-    "fteam_id": 15,
     "pid": 4887558,
     "name": "Emanuel Wilson",
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1448,6 +1426,17 @@
     "pos": "K",
     "pro": "NYJ",
     "slot": "K",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "She sung Al",
+    "fteam_id": 15,
+    "pid": 4682745,
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "pro": "MIA",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
