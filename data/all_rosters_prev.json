@@ -145,33 +145,33 @@
   {
     "fteam": "IM HIM",
     "fteam_id": 1,
-    "pid": 4696044,
-    "name": "Kaelon Black",
-    "pos": "RB",
-    "pro": "SF",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
-    "pid": 4373678,
-    "name": "Khalil Shakir",
-    "pos": "WR",
-    "pro": "BUF",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
     "pid": 4912274,
     "name": "Sione Vaki",
     "pos": "RB",
     "pro": "DET",
     "slot": "RB",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4360438,
+    "name": "Brandon Aiyuk",
+    "pos": "WR",
+    "pro": "FA",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4569682,
+    "name": "Audric Estime",
+    "pos": "RB",
+    "pro": "NO",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -271,7 +271,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -425,7 +425,7 @@
     "pos": "WR",
     "pro": "GB",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -447,7 +447,7 @@
     "pos": "WR",
     "pro": "PHI",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -530,8 +530,8 @@
   {
     "fteam": "JALEN, this is for you❤️",
     "fteam_id": 10,
-    "pid": 2576336,
-    "name": "Ameer Abdullah",
+    "pid": 4362619,
+    "name": "Chris Rodriguez Jr.",
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
@@ -623,7 +623,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "RB/WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -700,7 +700,7 @@
     "pos": "RB",
     "pro": "NYG",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -865,7 +865,7 @@
     "pos": "RB",
     "pro": "LAR",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -919,7 +919,7 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "pro": "PIT",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -963,7 +963,7 @@
     "name": "Parker Washington",
     "pos": "WR",
     "pro": "JAX",
-    "slot": "IR",
+    "slot": "WR",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -986,7 +986,7 @@
     "pos": "WR",
     "pro": "NYG",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -997,17 +997,6 @@
     "pos": "TE",
     "pro": "BUF",
     "slot": "TE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Till The Fat Lady Sings ",
-    "fteam_id": 13,
-    "pid": 4360635,
-    "name": "Chig Okonkwo",
-    "pos": "TE",
-    "pro": "WSH",
-    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1129,8 +1118,8 @@
     "pos": "RB",
     "pro": "CLE",
     "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Mikeeee",
@@ -1206,7 +1195,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1316,7 +1305,7 @@
     "pos": "WR",
     "pro": "GB",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1326,7 +1315,7 @@
     "name": "Jacory Croskey-Merritt",
     "pos": "RB",
     "pro": "WSH",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1393,7 +1382,7 @@
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1436,7 +1425,7 @@
     "name": "Jaylen Wright",
     "pos": "RB",
     "pro": "MIA",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1569,7 +1558,7 @@
     "pos": "TE",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {

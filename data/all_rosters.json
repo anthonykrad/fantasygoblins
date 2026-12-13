@@ -149,17 +149,6 @@
     "name": "Sione Vaki",
     "pos": "RB",
     "pro": "DET",
-    "slot": "RB",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
-    "pid": 4360438,
-    "name": "Brandon Aiyuk",
-    "pos": "WR",
-    "pro": "FA",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -171,8 +160,30 @@
     "name": "Audric Estime",
     "pos": "RB",
     "pro": "NO",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4361529,
+    "name": "Isiah Pacheco",
+    "pos": "RB",
+    "pro": "DET",
+    "slot": "IR",
+    "status": "QUESTIONABLE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 3126486,
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "pro": "SF",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -919,7 +930,7 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "pro": "PIT",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -963,9 +974,9 @@
     "name": "Parker Washington",
     "pos": "WR",
     "pro": "JAX",
-    "slot": "WR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "slot": "IR",
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1041,8 +1052,8 @@
     "pos": "RB",
     "pro": "PHI",
     "slot": "IR",
-    "status": "INJURY_RESERVE",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1359,8 +1370,8 @@
     "name": "Jakobi Meyers",
     "pos": "WR",
     "pro": "JAX",
-    "slot": "BE",
-    "status": "QUESTIONABLE",
+    "slot": "RB/WR",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1425,7 +1436,7 @@
     "name": "Jaylen Wright",
     "pos": "RB",
     "pro": "MIA",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
