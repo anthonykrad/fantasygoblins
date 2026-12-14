@@ -149,8 +149,8 @@
     "name": "Sione Vaki",
     "pos": "RB",
     "pro": "DET",
-    "slot": "BE",
-    "status": "ACTIVE",
+    "slot": "RB",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -160,19 +160,8 @@
     "name": "Audric Estime",
     "pos": "RB",
     "pro": "NO",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
-    "pid": 4361529,
-    "name": "Isiah Pacheco",
-    "pos": "RB",
-    "pro": "DET",
-    "slot": "IR",
-    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -183,7 +172,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -282,7 +271,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -589,7 +578,7 @@
     "name": "Romeo Doubs",
     "pos": "WR",
     "pro": "NE",
-    "slot": "IR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -600,9 +589,9 @@
     "name": "D'Andre Swift",
     "pos": "RB",
     "pro": "CHI",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "slot": "BE",
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "A win is likely",
@@ -612,7 +601,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -635,17 +624,6 @@
     "pro": "CLE",
     "slot": "RB/WR",
     "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "A win is likely",
-    "fteam_id": 11,
-    "pid": -16002,
-    "name": "Bills D/ST",
-    "pos": "D/ST",
-    "pro": "BUF",
-    "slot": "D/ST",
-    "status": null,
     "injured": false
   },
   {
@@ -684,17 +662,6 @@
   {
     "fteam": "A win is likely",
     "fteam_id": 11,
-    "pid": 4869645,
-    "name": "Caleb Douglas",
-    "pos": "WR",
-    "pro": "MIA",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "A win is likely",
-    "fteam_id": 11,
     "pid": 4258173,
     "name": "Nico Collins",
     "pos": "WR",
@@ -710,8 +677,30 @@
     "name": "Cam Skattebo",
     "pos": "RB",
     "pro": "NYG",
+    "slot": "RB",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "A win is likely",
+    "fteam_id": 11,
+    "pid": 4038441,
+    "name": "Justice Hill",
+    "pos": "RB",
+    "pro": "BAL",
     "slot": "BE",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "A win is likely",
+    "fteam_id": 11,
+    "pid": -16030,
+    "name": "Jaguars D/ST",
+    "pos": "D/ST",
+    "pro": "JAX",
+    "slot": "D/ST",
+    "status": null,
     "injured": false
   },
   {
@@ -733,7 +722,7 @@
     "pos": "RB",
     "pro": "GB",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -744,7 +733,7 @@
     "pos": "QB",
     "pro": "KC",
     "slot": "QB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -854,7 +843,7 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -920,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -952,7 +941,7 @@
     "name": "Tony Pollard",
     "pos": "RB",
     "pro": "TEN",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1029,7 +1018,7 @@
     "name": "Kyle Monangai",
     "pos": "RB",
     "pro": "CHI",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1052,7 +1041,7 @@
     "pos": "RB",
     "pro": "PHI",
     "slot": "IR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1128,7 +1117,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "RB",
+    "slot": "BE",
     "status": "OUT",
     "injured": true
   },
@@ -1172,7 +1161,7 @@
     "name": "RJ Harvey",
     "pos": "RB",
     "pro": "DEN",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1183,7 +1172,7 @@
     "name": "Matthew Stafford",
     "pos": "QB",
     "pro": "LAR",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1206,8 +1195,8 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "DOUBTFUL",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Mikeeee",
@@ -1256,23 +1245,23 @@
   {
     "fteam": "Mikeeee",
     "fteam_id": 14,
-    "pid": 3912547,
-    "name": "Sam Darnold",
-    "pos": "QB",
-    "pro": "SEA",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Mikeeee",
-    "fteam_id": 14,
     "pid": -16003,
     "name": "Bears D/ST",
     "pos": "D/ST",
     "pro": "CHI",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "Mikeeee",
+    "fteam_id": 14,
+    "pid": 4429084,
+    "name": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "pro": "IND",
+    "slot": "QB",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1294,7 +1283,7 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "TE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1337,7 +1326,7 @@
     "name": "Chase Brown",
     "pos": "RB",
     "pro": "CIN",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1414,7 +1403,7 @@
     "name": "Woody Marks",
     "pos": "RB",
     "pro": "HOU",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1722,20 +1711,9 @@
     "name": "Jahmyr Gibbs",
     "pos": "RB",
     "pro": "DET",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": -16025,
-    "name": "49ers D/ST",
-    "pos": "D/ST",
-    "pro": "SF",
-    "slot": "D/ST",
-    "status": null,
-    "injured": false
+    "slot": "BE",
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Chase Bank",
@@ -1777,7 +1755,7 @@
     "name": "Dylan Sampson",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1801,6 +1779,17 @@
     "pro": "IND",
     "slot": "K",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": -16021,
+    "name": "Eagles D/ST",
+    "pos": "D/ST",
+    "pro": "PHI",
+    "slot": "D/ST",
+    "status": null,
     "injured": false
   }
 ]
