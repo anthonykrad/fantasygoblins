@@ -509,16 +509,18 @@
   },
   "Trevor Lawrence": {
     "tags": [
-      "Elite Starter"
+      "Elite Starter",
+      "Injury"
     ],
     "bullets": [
       "Ranked QB11 for 2026 — with Etienne now gone to New Orleans, more of the offense funnels through Lawrence's arm and legs; expected to throw 30+ TDs for the first time.",
-      "UPDATE: threw 3 TD passes (including to Parker Washington and Jakobi Meyers) in Jacksonville's 35-6 rout of New England in Week 3 (9/27) — a strong bounce-back performance for the passing game (Jaguars.com, SI/OnSI)."
+      "UPDATE: threw 3 TD passes (including to Parker Washington and Jakobi Meyers) in Jacksonville's 35-6 rout of New England in Week 3 (9/27) — a strong bounce-back performance for the passing game (Jaguars.com, SI/OnSI).",
+      "NEW -- CONCUSSION PROTOCOL AFTER WEEK 14 WIN (12/14-15): exited Jacksonville's 27-9 Monday night win over Pittsburgh in concussion protocol after self-reporting symptoms to the medical staff postgame; finished 17-of-28 for 175 yards, a TD and an INT before being pulled (AP, NFL.com, 12/14-15). No independent neurological clearance has been reported yet, and the NFL's protocol carries no set return timeline; backup QB Quinn Ewers would start Sunday's road game at Houston (Week 15) if Lawrence isn't cleared in time. Adding the standard Injury tier given the genuinely open-ended nature of concussion recovery; will update once a practice report or clearance news breaks."
     ]
   },
   "Bhayshul Tuten": {
     "tags": [
-      "Injury"
+      "Healthy"
     ],
     "bullets": [
       "Illness that sent him home from a Sept 2 practice was a non-issue by kickoff — logged a full workload in Jacksonville's Week 1 win over Cleveland with 15 carries for 66 yards plus a catch for 22 yards.",
@@ -534,7 +536,8 @@
       "OUT WEEK 12, ‘MULTIPLE WEEKS’ POSSIBLE (11/29-12/1): the Jaguars shut Tuten down for Week 12 at Tennessee after he played through the recurring foot/ankle issue for nearly a month; NFL Network's Ian Rapoport said it “would not be surprising” if he misses multiple weeks. For Sunday's Week 13 home game vs. Chicago (12/6), NBC Sports says the hope is he returns, but no Jaguars practice report has posted yet and FantasyPros' model gives just a 33% chance he plays (NBC Sports, Yahoo Sports, FantasyPros, 11/29-12/1). Chris Rodriguez Jr. remains the clear next-man-up. Keeping standard Injury tier given the genuinely uncertain, possibly multi-week timeline.",
       "QUESTIONABLE FLIP FOR WEEK 13 VS. CHICAGO (12/2-3): the roster feed flips him from OUT to QUESTIONABLE ahead of Sunday's home game vs. the Bears (12/6) — consistent with last week's \"hope is he returns\" framing (NBC Sports) after the Jaguars shut him down for Week 12 at Tennessee, though no independently-confirmed Wednesday practice report (full/limited/DNP) turned up via search as of this update. Chris Rodriguez Jr. remains the clear next-man-up if Tuten sits again. Keeping the standard Injury tier pending Friday's official designation.",
       "CONFIRMED OUT AGAIN, WEEK 13 VS. BEARS (12/5-6): officially ruled OUT for Sunday's home game vs. Chicago (12/6), a continuation of the same recurring ankle/foot issue that has now cost him most of the second half of the season -- he joins Parker Washington (shoulder/AC joint) among Jacksonville's wideout/backfield absences for this game. Chris Rodriguez Jr. remains the clear next-man-up at RB. No fresh multi-week timeline reported beyond last week's framing; keeping the standard Injury tier.",
-      "ROSTER FEED RESET TO QUESTIONABLE, AHEAD OF WEEK 14 VS. STEELERS (12/9): the status flips from OUT to QUESTIONABLE as Jacksonville opens Week 14 prep for Monday night's home game vs. Pittsburgh (12/14) -- standard early-week feed reset, not a real medical update; the Week 14 Wednesday practice report (due 12/10) hasn't been published yet. Still dealing with the same recurring ankle/foot issue that cost him most of the second half. Keeping the standard Injury tier pending Wednesday's actual practice designation."
+      "ROSTER FEED RESET TO QUESTIONABLE, AHEAD OF WEEK 14 VS. STEELERS (12/9): the status flips from OUT to QUESTIONABLE as Jacksonville opens Week 14 prep for Monday night's home game vs. Pittsburgh (12/14) -- standard early-week feed reset, not a real medical update; the Week 14 Wednesday practice report (due 12/10) hasn't been published yet. Still dealing with the same recurring ankle/foot issue that cost him most of the second half. Keeping the standard Injury tier pending Wednesday's actual practice designation.",
+      "CLEARED AND DELIVERED, WEEK 14 VS. STEELERS (12/14-15): carried a questionable tag into Monday night but was cleared to play and delivered -- our stats feed shows 13.9 fantasy points in Jacksonville's 27-9 win, consistent with him being fully past the ankle/foot issue that cost him time earlier this season. Worth noting Jacksonville also added RB J.K. Dobbins (released by Denver) to the backfield this week as insurance/competition, though beat reporters are framing Chris Rodriguez Jr. (see his note), not Tuten, as the one getting squeezed out of the depth chart. Upgrading tag from Injury back to Healthy given the clean workload and no setback."
     ]
   },
   "Rashee Rice": {
@@ -1123,10 +1126,11 @@
   },
   "Tucker Kraft": {
     "tags": [
-      "Healthy"
+      "Long-Term Injury"
     ],
     "bullets": [
-      "Confirmed \"full-go\" for Week 1 vs. Minnesota after full-contact clearance and full participation in a joint practice vs. Arizona — a clean upgrade off the torn ACL, though still his first year back."
+      "Confirmed \"full-go\" for Week 1 vs. Minnesota after full-contact clearance and full participation in a joint practice vs. Arizona — a clean upgrade off the torn ACL, though still his first year back.",
+      "SEASON-ENDING MCL TEAR (12/14-15): carted off in the second half of Sunday night's 40-37 loss to Buffalo (Week 14) after safety Cole Bishop hit him on an 11-yard catch; a Monday MRI confirmed a significant MCL tear (ACL reportedly intact) that NFL Network's Ian Rapoport says will likely require season-ending surgery. HC Matt LaFleur said he believes surgery will be needed but hadn't gotten official confirmation yet (ESPN, NFL Network, 12/14-15). With Green Bay at 7-6 and four games left, a 2026 return is very unlikely. Upgrading tag from Healthy directly to Long-Term Injury given the reported season-ending timeline; Luke Musgrave projects as Green Bay's new TE1 in his absence."
     ]
   },
   "Josh Jacobs": {
@@ -1244,7 +1248,7 @@
   "Patrick Mahomes": {
     "tags": [
       "Elite Starter",
-      "Healthy"
+      "Health Watch"
     ],
     "bullets": [
       "The lingering \"knee\" injury-report notation from his offseason ACL/LCL recovery was a non-factor in Kansas City's Week 1 win over Denver — went 15/27 for 184 yards and 2 passing TDs (1 INT) and added 7 carries for 23 yards and a rushing TD.",
@@ -1252,7 +1256,8 @@
       "NEW QUESTIONABLE TAG (11/9-10): picked up a QUESTIONABLE designation this week with no fresh injury report confirmed via search as of this update -- most likely the standard weekly placeholder reset given the lingering offseason knee notation has been a non-factor all season. No tag change pending confirmation.",
       "CLEARED (11/13-14): the elbow strain/sprain suffered in the Week 9 win over the Jets has resolved -- roster feed flips him to ACTIVE for Sunday's Week 10 game at Atlanta, consistent with HC Andy Reid calling it minor and Mahomes himself saying this week it was improving. Upgrading tag from Health Watch to Healthy.",
       "FIRST MULTI-INT GAME OF THE SEASON, STILL WINS (12/3-4): threw two interceptions for the first time all season but still passed for 315 yards, leading a go-ahead fourth-quarter drive that ended in a Kenneth Walker III TD run and then hitting Travis Kelce for the two-point conversion, turning a 10-9 deficit into a 17-10 road win over the Rams at SoFi Stadium and improving Kansas City to 9-3 (ESPN, Yahoo Sports, NBC Chicago, 12/3-4). No injury reported from the game.",
-      "PLAYED THROUGH NORMAL MAINTENANCE, WEEK 14 (12/13-14): carried the lingering knee/right-elbow injury-report notations into Week 14 but was a full practice participant, and played -- our stats feed shows 13.92 fantasy points, right in line with his season norm. No new injury or setback reported. Keeping Healthy."
+      "PLAYED THROUGH NORMAL MAINTENANCE, WEEK 14 (12/13-14): carried the lingering knee/right-elbow injury-report notations into Week 14 but was a full practice participant, and played -- our stats feed shows 13.92 fantasy points, right in line with his season norm. No new injury or setback reported. Keeping Healthy.",
+      "NEW HAMSTRING TWEAK, LATE IN WEEK 14 LOSS AT CINCINNATI (12/14-15): tweaked his left hamstring in the fourth quarter of Kansas City's 30-20 Week 14 loss at the Bengals (12/13); he said afterward he doesn't expect it to be a problem going forward, and no practice-report designation has posted yet (The Fantasy Footballers, 12/13-14). Downgrading tag from Healthy to Health Watch as a tracking flag pending this week's practice report; no setback expected per his own comments."
     ]
   },
   "Travis Kelce": {
@@ -1824,7 +1829,8 @@
       "NEW QUESTIONABLE FLIP, ACHILLES (12/2-4): HC Kyle Shanahan held him out of Wednesday's practice as a maintenance day for the recurring Achilles tendinitis, then Evans was again a non-participant Thursday though spotted doing walkthrough work (Rotowire, Yahoo Sports, 12/2-3). He's played each of the last two games since his 3-game absence; carries QUESTIONABLE into Sunday's Week 13 game at Arizona, with the 49ers' Friday report expected to clarify.",
       "PLAYED THROUGH NORMAL MAINTENANCE PATTERN (12/6): The Achilles tendinitis management (missed practice reps again ahead of Week 13) did not cost him game time -- caught 4 of 6 targets for 54 yards and a TD in San Francisco's 33-23 win over the Giants, also drawing a key DPI that set up a George Kittle score (NBC Sports/Rotoworld, Rotowire, FantasyPros, 12/6). Expected to continue as a key piece in Week 14 vs. the Rams barring a setback -- a quiet but healthy outing, no escalation from the usual maintenance-day pattern. Keeping Health Watch given the chronic, recurring nature of the tendinitis.",
       "UPDATE (12/10): Our roster data listing him on San Francisco is correct, not an error -- Evans signed a 3-year, $60.4M deal with the 49ers in March 2026 free agency after 12 seasons in Tampa Bay (CBS Sports, NFL.com, 3/9/26). Flipped to QUESTIONABLE on this week's Week 14 injury report; the specific body part was not confirmed via search as of this update -- verify Friday's official 49ers report before Sunday's game.",
-      "QUIET BUT ACTIVE, WEEK 14 VS. RAMS (12/13-14): carried the recurring right Achilles tendinitis into a third straight Questionable tag, didn't practice Wednesday or Thursday, and was only a limited participant Friday -- his status wasn't locked in until inactives roughly 90 minutes before the 4:25pm ET kickoff. He played, but our stats feed shows just 2.8 fantasy points, down from 9.4 the week before, consistent with a restricted role. Keeping Health Watch given the chronic, recurring nature of the injury."
+      "QUIET BUT ACTIVE, WEEK 14 VS. RAMS (12/13-14): carried the recurring right Achilles tendinitis into a third straight Questionable tag, didn't practice Wednesday or Thursday, and was only a limited participant Friday -- his status wasn't locked in until inactives roughly 90 minutes before the 4:25pm ET kickoff. He played, but our stats feed shows just 2.8 fantasy points, down from 9.4 the week before, consistent with a restricted role. Keeping Health Watch given the chronic, recurring nature of the injury.",
+      "DNP MONDAY, STANDARD ACHILLES MAINTENANCE (12/14-15): listed as a non-participant on the 49ers' Monday estimated injury report with the chronic right Achilles tendinitis -- consistent with the recurring maintenance-day pattern seen most weeks since Week 6, not a new setback. Played a reduced 42 snaps in Sunday's Week 14 win over the Rams, finishing with just 1 catch for 18 yards (2.8 fantasy points) as the Niners continue to manage his workload down the stretch. Keeping Health Watch."
     ]
   },
   "George Kittle": {
@@ -1850,7 +1856,8 @@
   "Deebo Samuel Sr.": {
     "tags": [
       "Aging Watch",
-      "Bounce-Back Watch"
+      "Bounce-Back Watch",
+      "Health Watch"
     ],
     "bullets": [
       "Two straight down seasons (sub-12 PPG each) with the worst YPRR marks of his career and a shrinking red-zone role.",
@@ -1866,7 +1873,8 @@
       "OFFICIALLY QUESTIONABLE, SHOULDER (11/30-12/1): carries a QUESTIONABLE tag into Sunday's Week 13 home game vs. the Giants (12/6) after a defender landed on his shoulder late in the 11/29 win over Seattle. HC Kyle Shanahan said Monday “he's gonna be in pain for a few days, hopefully that'll heal up for next week,” and that practice participation this week will likely be affected -- no fracture found despite the initial scare. Keeping Health Watch given the painful-but-not-ruled-out framing; revisit after this week's practice reports.",
       "CONFIRMED OUT, DNP ALL WEEK (12/4-6): officially ruled OUT for Sunday's Week 13 home game vs. the Giants -- did not practice at all this week with the shoulder injury suffered late in the 11/29 win over Seattle, a worse sign than HC Kyle Shanahan's earlier 'hopefully heal up for next week' framing. Brock Purdy (ankle) is confirmed back as SF's starting QB for this game; Mike Evans (Achilles) also carries a questionable tag of his own. No specific multi-week timeline reported yet. Downgrading tag from Health Watch to the standard Injury tier given the real, confirmed missed game.",
       "ROSTER FLIP TO QUESTIONABLE, NO PRACTICE REPORT YET (12/8-9): the feed resets him from OUT to QUESTIONABLE ahead of Week 14, but no fresh Shanahan quote or practice report beyond last week's shoulder injury news turned up via search. Keeping the standard Injury tier pending this week's actual practice participation reports.",
-      "BIG WEEK 14 AFTER QUIET WEEK 13 (12/13-14): roster status flipped from Questionable to Active ahead of Sunday's game, and he delivered -- 14.2 fantasy points per our stats feed, up from 0.0 the week before. The specific reason for the Week 13 no-show (injury vs. inactive) was not independently confirmed via search as of this update. Downgrading tag from the standard Injury tier to Bounce-Back Watch given the clean, productive return; Aging Watch remains the standalone long-term item."
+      "BIG WEEK 14 AFTER QUIET WEEK 13 (12/13-14): roster status flipped from Questionable to Active ahead of Sunday's game, and he delivered -- 14.2 fantasy points per our stats feed, up from 0.0 the week before. The specific reason for the Week 13 no-show (injury vs. inactive) was not independently confirmed via search as of this update. Downgrading tag from the standard Injury tier to Bounce-Back Watch given the clean, productive return; Aging Watch remains the standalone long-term item.",
+      "MONITORING SHOULDER, LIMITED MONDAY AHEAD OF THURSDAY NIGHT WEEK 15 (12/14-15): listed as a limited practice participant on the 49ers' Monday estimated report with the shoulder issue (reported as a partial dislocation/subluxation) suffered late in the Week 13 win over Seattle; Rotowire reads the limited designation as standard maintenance with no new setback, and he's considered on track to play Thursday night's Week 15 game at the Chargers on a short week. Adding Health Watch as a tracking flag given the short turnaround; not downgrading Bounce-Back Watch given last week's clean, productive Week 14 outing (14.2 fantasy points)."
     ]
   },
   "Emeka Egbuka": {
@@ -2238,7 +2246,8 @@
       "ACTIVE AFTER PREGAME TEST, LIKELY LIMITED (12/6): Had not practiced at all during Week 13 prep (trending toward inactive per ESPN's Daniel Oyefusi as of Friday) but passed a pregame workout and was declared ACTIVE for Sunday's home game vs. Cincinnati after meeting with GM Andrew Berry and HC Todd Monken on the field -- his third straight week dealing with the quad. No confirmed snap/target count, but given zero practice reps in three weeks, a limited role is the fair assumption; a DNP in Week 14 prep would point back toward Short-Term Injury. Downgrading to Health Watch given he's cleared to play, while flagging the quad is clearly not fully right.",
       "UPDATE (12/10): Has been managing a quad injury since a Week 10 punt return -- missed Week 12 vs. the Raiders, then was a game-time call who played and helped Cleveland beat Cincinnati 27-10 in Week 13 (12/6-7). Today's ACTIVE->QUESTIONABLE flip suggests the quad is still being managed into Week 14; no new or worse injury reported, treat as day-to-day.",
       "UPDATE (12/11): Limited again at Wednesday's practice with the same quad injury that's been managed since Week 10, alongside fellow banged-up Browns WRs KC Concepcion (hamstring) and Malachi Corley (quad) -- no Friday designation independently confirmed via search, but our roster feed shows him cleared to ACTIVE for Sunday's Week 14 home game vs. Atlanta. Keeping Health Watch given the quad still isn't fully behind him.",
-      "PLAYED THROUGH QUAD AGAIN, QUIET WEEK 14 (12/13-14): remained limited in practice Wednesday and Thursday with the quad injury that's dogged him since Week 10, telling reporters it felt a lot better than the previous week. Played Sunday vs. Atlanta -- our stats feed shows 3.2 fantasy points, a quiet outing consistent with his reduced role over the past month. No new setback; keeping Health Watch given the quad still isn't fully behind him."
+      "PLAYED THROUGH QUAD AGAIN, QUIET WEEK 14 (12/13-14): remained limited in practice Wednesday and Thursday with the quad injury that's dogged him since Week 10, telling reporters it felt a lot better than the previous week. Played Sunday vs. Atlanta -- our stats feed shows 3.2 fantasy points, a quiet outing consistent with his reduced role over the past month. No new setback; keeping Health Watch given the quad still isn't fully behind him.",
+      "NEW -- CONCUSSION, NOT THE QUAD, WEEK 14 AT FALCONS (12/14-15): exited Sunday's game at Atlanta and did not return after being evaluated for a concussion (2 catches, 12 yards before leaving) -- a different issue from the quad injury he'd been managing since Week 10, which wasn't mentioned as a factor in this exit (The Fantasy Footballers, TSN, 12/13-14). He'll now go through the NFL's concussion protocol ahead of next week; no clearance confirmed yet. Keeping Health Watch tier given the genuinely uncertain protocol timeline."
     ]
   },
   "Juwan Johnson": {
@@ -2626,7 +2635,8 @@
     "bullets": [
       "NEW TO NOTES (11/6): Jacksonville backup RB newly added to a FantasyGoblins roster this week as a Bhayshul Tuten handcuff. Was himself limited in practice with a hand injury ahead of this week's Thursday night win over Baltimore, but was in line to be the top complementary back had Tuten (ankle/foot) been unable to play (CBS Sports, Yahoo Sports, Heavy.com, 11/2-5). Tuten ultimately played and scored, so Rodriguez's workload Thursday was not expanded -- pure speculative stash for now.",
       "QUESTIONABLE FOR WEEK 11 (11/18-20): also listed as a limited Wednesday practice participant alongside Bhayshul Tuten and Jakobi Meyers (RotoBaller), and the roster feed flips him from ACTIVE to QUESTIONABLE for Sunday's road game at the Giants. Still Jacksonville's clear backup/handcuff behind Tuten rather than a standalone fantasy factor; adding Health Watch tag given the new practice-limitation flag.",
-      "CLEARED, FULL PARTICIPANT (11/21-22): progressed from limited Wednesday/Thursday practice to a full Friday practice with the hand injury and carries no game-status designation into today's Week 11 game at the Giants (Yahoo Sports/ClutchPoints, Jaguars Wire, 11/20-21). Remains purely Bhayshul Tuten's backup/handcuff with no standalone role; dropping the Health Watch tag now that he's fully cleared."
+      "CLEARED, FULL PARTICIPANT (11/21-22): progressed from limited Wednesday/Thursday practice to a full Friday practice with the hand injury and carries no game-status designation into today's Week 11 game at the Giants (Yahoo Sports/ClutchPoints, Jaguars Wire, 11/20-21). Remains purely Bhayshul Tuten's backup/handcuff with no standalone role; dropping the Health Watch tag now that he's fully cleared.",
+      "ROSTER CRUNCH, LIKELY ON THE WAY OUT (12/14-15): was a healthy scratch (not injured) for Monday night's win over Pittsburgh after Jacksonville added RB J.K. Dobbins (released by Denver) to the backfield mix earlier in the week -- Jaguars OnSI's John Shipley says a release is \"more likely than not\" with Dobbins and a healthy Bhayshul Tuten now ahead of him on the depth chart (Heavy, Jaguars OnSI, 12/9-12). The roster feed's new OUT designation reflects this inactive/release-risk situation, not a fresh injury. Remains purely a speculative handcuff stash for now, and an increasingly shaky one."
     ]
   },
   "Keon Coleman": {
