@@ -79,17 +79,6 @@
   {
     "fteam": "IM HIM",
     "fteam_id": 1,
-    "pid": 3150744,
-    "name": "Chase McLaughlin",
-    "pos": "K",
-    "pro": "TB",
-    "slot": "K",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "IM HIM",
-    "fteam_id": 1,
     "pid": 4242335,
     "name": "Jonathan Taylor",
     "pos": "RB",
@@ -151,6 +140,39 @@
     "pro": "SF",
     "slot": "RB/WR",
     "status": "QUESTIONABLE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4373678,
+    "name": "Khalil Shakir",
+    "pos": "WR",
+    "pro": "BUF",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 4678008,
+    "name": "Jonathon Brooks",
+    "pos": "RB",
+    "pro": "CAR",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "IM HIM",
+    "fteam_id": 1,
+    "pid": 17372,
+    "name": "Chris Boswell",
+    "pos": "K",
+    "pro": "PIT",
+    "slot": "K",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -491,7 +513,7 @@
     "pos": "TE",
     "pro": "MIN",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -849,22 +871,22 @@
   {
     "fteam": "Putt putt Winner 2x CHAMP",
     "fteam_id": 12,
-    "pid": 3128429,
-    "name": "Courtland Sutton",
-    "pos": "WR",
-    "pro": "DEN",
-    "slot": "BE",
+    "pid": 3046439,
+    "name": "Hunter Henry",
+    "pos": "TE",
+    "pro": "NE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
     "fteam_id": 12,
-    "pid": 3046439,
-    "name": "Hunter Henry",
+    "pid": 3054212,
+    "name": "Jonnu Smith",
     "pos": "TE",
-    "pro": "NE",
-    "slot": "TE",
+    "pro": "GB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -897,7 +919,7 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "pro": "PIT",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -919,7 +941,7 @@
     "name": "Tony Pollard",
     "pos": "RB",
     "pro": "TEN",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -941,7 +963,7 @@
     "name": "Parker Washington",
     "pos": "WR",
     "pro": "JAX",
-    "slot": "IR",
+    "slot": "WR",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -996,7 +1018,7 @@
     "name": "Kyle Monangai",
     "pos": "RB",
     "pro": "CHI",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1173,7 +1195,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "DOUBTFUL",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1293,7 +1315,7 @@
     "name": "Jacory Croskey-Merritt",
     "pos": "RB",
     "pro": "WSH",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1355,17 +1377,6 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4887558,
-    "name": "Emanuel Wilson",
-    "pos": "RB",
-    "pro": "SEA",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
     "pid": 4429059,
     "name": "Woody Marks",
     "pos": "RB",
@@ -1397,7 +1408,29 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": 4430871,
+    "name": "Sean Tucker",
+    "pos": "RB",
+    "pro": "TB",
+    "slot": "RB/WR",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": -16020,
+    "name": "Jets D/ST",
+    "pos": "D/ST",
+    "pro": "NYJ",
+    "slot": "D/ST",
+    "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4374302,
     "name": "Amon-Ra St. Brown",
@@ -1408,7 +1441,7 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4241389,
     "name": "CeeDee Lamb",
@@ -1419,18 +1452,18 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4427366,
     "name": "Breece Hall",
     "pos": "RB",
     "pro": "NYJ",
-    "slot": "RB",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 3916387,
     "name": "Lamar Jackson",
@@ -1441,29 +1474,29 @@
     "injured": true
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4596448,
     "name": "Bucky Irving",
     "pos": "RB",
     "pro": "TB",
-    "slot": "RB",
-    "status": "ACTIVE",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4569173,
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "pro": "NE",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 3953687,
     "name": "Brandon Aubrey",
@@ -1474,7 +1507,7 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 15847,
     "name": "Travis Kelce",
@@ -1485,18 +1518,18 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4426385,
     "name": "Zach Charbonnet",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 3045147,
     "name": "James Conner",
@@ -1507,7 +1540,7 @@
     "injured": true
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 2577417,
     "name": "Dak Prescott",
@@ -1518,7 +1551,7 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 5083076,
     "name": "Harold Fannin Jr.",
@@ -1529,7 +1562,7 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": 4372016,
     "name": "Jaylen Waddle",
@@ -1540,47 +1573,47 @@
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": -16009,
     "name": "Packers D/ST",
     "pos": "D/ST",
     "pro": "GB",
-    "slot": "D/ST",
+    "slot": "BE",
     "status": null,
     "injured": false
   },
   {
-    "fteam": "Job finished? ",
-    "fteam_id": 16,
-    "pid": 4426338,
-    "name": "Bo Nix",
-    "pos": "QB",
-    "pro": "DEN",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Job finished? ",
-    "fteam_id": 16,
-    "pid": 4567104,
-    "name": "Will Reichard",
-    "pos": "K",
-    "pro": "MIN",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Job finished? ",
+    "fteam": "CTE",
     "fteam_id": 16,
     "pid": -16012,
     "name": "Chiefs D/ST",
     "pos": "D/ST",
     "pro": "KC",
-    "slot": "BE",
+    "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "CTE",
+    "fteam_id": 16,
+    "pid": 4696044,
+    "name": "Kaelon Black",
+    "pos": "RB",
+    "pro": "SF",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "CTE",
+    "fteam_id": 16,
+    "pid": 4360438,
+    "name": "Brandon Aiyuk",
+    "pos": "WR",
+    "pro": "FA",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1601,7 +1634,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "pro": "PHI",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1678,7 +1711,7 @@
     "name": "Jahmyr Gibbs",
     "pos": "RB",
     "pro": "DET",
-    "slot": "BE",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1729,17 +1762,6 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 4837248,
-    "name": "Fernando Mendoza",
-    "pos": "QB",
-    "pro": "LV",
-    "slot": "QB",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 4571557,
     "name": "Spencer Shrader",
     "pos": "K",
@@ -1751,10 +1773,21 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": -16021,
-    "name": "Eagles D/ST",
+    "pid": 3052587,
+    "name": "Baker Mayfield",
+    "pos": "QB",
+    "pro": "TB",
+    "slot": "QB",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": -16025,
+    "name": "49ers D/ST",
     "pos": "D/ST",
-    "pro": "PHI",
+    "pro": "SF",
     "slot": "D/ST",
     "status": null,
     "injured": false
