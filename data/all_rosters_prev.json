@@ -40,7 +40,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -172,7 +172,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -491,7 +491,7 @@
     "pos": "QB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -535,8 +535,8 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "A win is likely",
@@ -601,7 +601,7 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1184,8 +1184,8 @@
     "pos": "TE",
     "pro": "GB",
     "slot": "TE",
-    "status": "ACTIVE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Mikeeee",
@@ -1265,7 +1265,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 3918298,
     "name": "Josh Allen",
@@ -1276,7 +1276,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4432665,
     "name": "Brock Bowers",
@@ -1287,7 +1287,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4685278,
     "name": "Luther Burden III",
@@ -1298,7 +1298,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4248528,
     "name": "Christian Watson",
@@ -1309,7 +1309,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4575131,
     "name": "Jacory Croskey-Merritt",
@@ -1320,7 +1320,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4362238,
     "name": "Chase Brown",
@@ -1331,7 +1331,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4685247,
     "name": "Braelon Allen",
@@ -1342,7 +1342,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4695883,
     "name": "Jalen Coker",
@@ -1353,7 +1353,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 3916433,
     "name": "Jakobi Meyers",
@@ -1364,7 +1364,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4430807,
     "name": "Bijan Robinson",
@@ -1375,7 +1375,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4887558,
     "name": "Emanuel Wilson",
@@ -1386,7 +1386,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": -16029,
     "name": "Panthers D/ST",
@@ -1397,7 +1397,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4429059,
     "name": "Woody Marks",
@@ -1408,7 +1408,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 3124679,
     "name": "Jason Sanders",
@@ -1419,7 +1419,7 @@
     "injured": false
   },
   {
-    "fteam": "She sung Al",
+    "fteam": "love you 3 ",
     "fteam_id": 15,
     "pid": 4682745,
     "name": "Jaylen Wright",
@@ -1430,7 +1430,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4374302,
     "name": "Amon-Ra St. Brown",
@@ -1441,7 +1441,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4241389,
     "name": "CeeDee Lamb",
@@ -1452,7 +1452,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4427366,
     "name": "Breece Hall",
@@ -1463,7 +1463,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 3916387,
     "name": "Lamar Jackson",
@@ -1474,7 +1474,7 @@
     "injured": true
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4596448,
     "name": "Bucky Irving",
@@ -1485,7 +1485,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4569173,
     "name": "Rhamondre Stevenson",
@@ -1496,7 +1496,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 3953687,
     "name": "Brandon Aubrey",
@@ -1507,7 +1507,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 15847,
     "name": "Travis Kelce",
@@ -1518,7 +1518,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4426385,
     "name": "Zach Charbonnet",
@@ -1529,7 +1529,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 3045147,
     "name": "James Conner",
@@ -1540,7 +1540,7 @@
     "injured": true
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 2577417,
     "name": "Dak Prescott",
@@ -1551,7 +1551,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 5083076,
     "name": "Harold Fannin Jr.",
@@ -1562,7 +1562,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4372016,
     "name": "Jaylen Waddle",
@@ -1573,7 +1573,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": -16009,
     "name": "Packers D/ST",
@@ -1584,7 +1584,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4426338,
     "name": "Bo Nix",
@@ -1595,7 +1595,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": 4567104,
     "name": "Will Reichard",
@@ -1606,7 +1606,7 @@
     "injured": false
   },
   {
-    "fteam": "Negativity ",
+    "fteam": "Job finished? ",
     "fteam_id": 16,
     "pid": -16012,
     "name": "Chiefs D/ST",
