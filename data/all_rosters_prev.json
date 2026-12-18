@@ -40,7 +40,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -106,7 +106,7 @@
     "pos": "WR",
     "pro": "BAL",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -172,7 +172,7 @@
     "pos": "K",
     "pro": "PIT",
     "slot": "K",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -722,7 +722,7 @@
     "pos": "RB",
     "pro": "GB",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -810,7 +810,7 @@
     "pos": "RB",
     "pro": "DAL",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -843,7 +843,7 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -865,7 +865,7 @@
     "pos": "RB",
     "pro": "LAR",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -909,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -942,7 +942,7 @@
     "pos": "RB",
     "pro": "TEN",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1084,7 +1084,7 @@
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "pro": "SEA",
-    "slot": "RB/WR",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1106,7 +1106,7 @@
     "name": "Rashee Rice",
     "pos": "WR",
     "pro": "KC",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1117,7 +1117,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "BE",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1139,7 +1139,7 @@
     "name": "Jameson Williams",
     "pos": "WR",
     "pro": "DET",
-    "slot": "WR",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1150,7 +1150,7 @@
     "name": "Aaron Jones Sr.",
     "pos": "RB",
     "pro": "MIN",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1161,7 +1161,7 @@
     "name": "RJ Harvey",
     "pos": "RB",
     "pro": "DEN",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1184,7 +1184,7 @@
     "pos": "TE",
     "pro": "GB",
     "slot": "TE",
-    "status": "OUT",
+    "status": "INJURY_RESERVE",
     "injured": true
   },
   {
@@ -1194,7 +1194,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "pro": "MIA",
-    "slot": "BE",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1205,7 +1205,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "pro": "DAL",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1283,7 +1283,7 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "TE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1399,17 +1399,6 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4682745,
-    "name": "Jaylen Wright",
-    "pos": "RB",
-    "pro": "MIA",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
     "pid": 4430871,
     "name": "Sean Tucker",
     "pos": "RB",
@@ -1427,6 +1416,17 @@
     "pro": "NYJ",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": 4568024,
+    "name": "Josh Williams",
+    "pos": "RB",
+    "pro": "TB",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1448,7 +1448,7 @@
     "pos": "WR",
     "pro": "DAL",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1558,7 +1558,7 @@
     "pos": "TE",
     "pro": "CLE",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1718,28 +1718,6 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 4879194,
-    "name": "Josh Cameron",
-    "pos": "WR",
-    "pro": "JAX",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": 4710855,
-    "name": "Konata Mumpfield",
-    "pos": "WR",
-    "pro": "LAR",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 4576297,
     "name": "AJ Barner",
     "pos": "TE",
@@ -1790,6 +1768,28 @@
     "pro": "SF",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4601080,
+    "name": "Raheim Sanders",
+    "pos": "RB",
+    "pro": "CLE",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 5220680,
+    "name": "Ted Hurst III",
+    "pos": "WR",
+    "pro": "TB",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   }
 ]
