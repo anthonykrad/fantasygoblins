@@ -40,7 +40,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -106,7 +106,7 @@
     "pos": "WR",
     "pro": "BAL",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -167,12 +167,12 @@
   {
     "fteam": "IM HIM",
     "fteam_id": 1,
-    "pid": 17372,
-    "name": "Chris Boswell",
+    "pid": 4567104,
+    "name": "Will Reichard",
     "pos": "K",
-    "pro": "PIT",
+    "pro": "MIN",
     "slot": "K",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -227,7 +227,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -722,7 +722,7 @@
     "pos": "RB",
     "pro": "GB",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -843,7 +843,7 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -909,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1118,8 +1118,8 @@
     "pos": "RB",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Mikeeee",
@@ -1283,7 +1283,7 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "TE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1421,10 +1421,10 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4568024,
-    "name": "Josh Williams",
+    "pid": 4682745,
+    "name": "Jaylen Wright",
     "pos": "RB",
-    "pro": "TB",
+    "pro": "MIA",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1481,8 +1481,8 @@
     "pos": "RB",
     "pro": "TB",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "CTE",
@@ -1558,7 +1558,7 @@
     "pos": "TE",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1712,7 +1712,7 @@
     "pos": "RB",
     "pro": "DET",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {

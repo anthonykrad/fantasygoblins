@@ -227,7 +227,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -491,8 +491,8 @@
     "pos": "QB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "JALEN, this is for you❤️",
@@ -733,7 +733,7 @@
     "pos": "QB",
     "pro": "KC",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -865,7 +865,7 @@
     "pos": "RB",
     "pro": "LAR",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -942,7 +942,7 @@
     "pos": "RB",
     "pro": "TEN",
     "slot": "RB/WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -964,7 +964,7 @@
     "pos": "WR",
     "pro": "JAX",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1117,7 +1117,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1161,7 +1161,7 @@
     "name": "RJ Harvey",
     "pos": "RB",
     "pro": "DEN",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1492,7 +1492,7 @@
     "pos": "RB",
     "pro": "NE",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1525,7 +1525,7 @@
     "pos": "RB",
     "pro": "SEA",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1608,10 +1608,10 @@
   {
     "fteam": "CTE",
     "fteam_id": 16,
-    "pid": 4360438,
-    "name": "Brandon Aiyuk",
-    "pos": "WR",
-    "pro": "FA",
+    "pid": 4887558,
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "pro": "SEA",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1733,7 +1733,7 @@
     "name": "Dylan Sampson",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1745,17 +1745,6 @@
     "pos": "K",
     "pro": "IND",
     "slot": "K",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": 3052587,
-    "name": "Baker Mayfield",
-    "pos": "QB",
-    "pro": "TB",
-    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1777,7 +1766,7 @@
     "name": "Raheim Sanders",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1789,6 +1778,17 @@
     "pos": "WR",
     "pro": "TB",
     "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4426338,
+    "name": "Bo Nix",
+    "pos": "QB",
+    "pro": "DEN",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   }
