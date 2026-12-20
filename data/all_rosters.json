@@ -1492,7 +1492,7 @@
     "pos": "RB",
     "pro": "NE",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1635,7 +1635,7 @@
     "pos": "RB",
     "pro": "PHI",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
