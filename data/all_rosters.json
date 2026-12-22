@@ -447,7 +447,7 @@
     "pos": "WR",
     "pro": "PHI",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -491,8 +491,8 @@
     "pos": "QB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "JALEN, this is for you❤️",
@@ -711,8 +711,8 @@
     "pos": "TE",
     "pro": "CHI",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -843,7 +843,7 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1030,8 +1030,8 @@
     "pos": "K",
     "pro": "WSH",
     "slot": "K",
-    "status": "ACTIVE",
-    "injured": false
+    "status": "INJURY_RESERVE",
+    "injured": true
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1118,8 +1118,8 @@
     "pos": "RB",
     "pro": "CLE",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Mikeeee",
@@ -1195,8 +1195,8 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Mikeeee",
@@ -1458,7 +1458,7 @@
     "name": "Breece Hall",
     "pos": "RB",
     "pro": "NYJ",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1481,8 +1481,8 @@
     "pos": "RB",
     "pro": "TB",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "CTE",
@@ -1491,7 +1491,7 @@
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "pro": "NE",
-    "slot": "RB",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1513,7 +1513,7 @@
     "name": "Travis Kelce",
     "pos": "TE",
     "pro": "KC",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1557,7 +1557,7 @@
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "pro": "CLE",
-    "slot": "BE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
