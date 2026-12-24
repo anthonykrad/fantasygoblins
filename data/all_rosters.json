@@ -17,7 +17,7 @@
     "name": "Jayden Daniels",
     "pos": "QB",
     "pro": "WSH",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -29,7 +29,7 @@
     "pos": "WR",
     "pro": "NO",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -40,7 +40,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -72,7 +72,7 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "pro": "TEN",
-    "slot": "WR",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -94,7 +94,7 @@
     "name": "C.J. Stroud",
     "pos": "QB",
     "pro": "HOU",
-    "slot": "BE",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -149,7 +149,7 @@
     "name": "Khalil Shakir",
     "pos": "WR",
     "pro": "BUF",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -380,7 +380,7 @@
     "name": "Travis Etienne Jr.",
     "pos": "RB",
     "pro": "NO",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -413,7 +413,7 @@
     "name": "Jordan Love",
     "pos": "QB",
     "pro": "GB",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -479,7 +479,7 @@
     "name": "Tetairoa McMillan",
     "pos": "WR",
     "pro": "CAR",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -490,7 +490,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "pro": "JAX",
-    "slot": "BE",
+    "slot": "QB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -513,7 +513,7 @@
     "pos": "TE",
     "pro": "MIN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -535,7 +535,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -623,7 +623,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -711,7 +711,7 @@
     "pos": "TE",
     "pro": "CHI",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -909,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1283,7 +1283,7 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "TE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1481,7 +1481,7 @@
     "pos": "RB",
     "pro": "TB",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1492,7 +1492,7 @@
     "pos": "RB",
     "pro": "NE",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1502,7 +1502,7 @@
     "name": "Brandon Aubrey",
     "pos": "K",
     "pro": "DAL",
-    "slot": "K",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1524,7 +1524,7 @@
     "name": "Zach Charbonnet",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "RB",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1590,7 +1590,7 @@
     "name": "Emanuel Wilson",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1612,7 +1612,7 @@
     "name": "Matt Gay",
     "pos": "K",
     "pro": "LV",
-    "slot": "BE",
+    "slot": "K",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1634,9 +1634,9 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "pro": "PHI",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "slot": "BE",
+    "status": "INJURY_RESERVE",
+    "injured": true
   },
   {
     "fteam": "Chase Bank",
@@ -1678,7 +1678,7 @@
     "name": "DJ Moore",
     "pos": "WR",
     "pro": "BUF",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1689,7 +1689,7 @@
     "name": "Derrick Henry",
     "pos": "RB",
     "pro": "BAL",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1712,17 +1712,6 @@
     "pos": "TE",
     "pro": "SEA",
     "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": 4571557,
-    "name": "Spencer Shrader",
-    "pos": "K",
-    "pro": "IND",
-    "slot": "K",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1790,6 +1779,17 @@
     "pro": "NO",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 2473037,
+    "name": "Jason Myers",
+    "pos": "K",
+    "pro": "SEA",
+    "slot": "K",
+    "status": "ACTIVE",
     "injured": false
   }
 ]

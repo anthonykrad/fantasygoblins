@@ -227,7 +227,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -447,7 +447,7 @@
     "pos": "WR",
     "pro": "PHI",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -513,7 +513,7 @@
     "pos": "TE",
     "pro": "MIN",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -634,7 +634,7 @@
     "pos": "WR",
     "pro": "WSH",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1151,7 +1151,7 @@
     "pos": "RB",
     "pro": "MIN",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1305,7 +1305,7 @@
     "pos": "WR",
     "pro": "GB",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1377,17 +1377,6 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4429059,
-    "name": "Woody Marks",
-    "pos": "RB",
-    "pro": "HOU",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
     "pid": 3124679,
     "name": "Jason Sanders",
     "pos": "K",
@@ -1410,23 +1399,34 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": -16020,
-    "name": "Jets D/ST",
-    "pos": "D/ST",
-    "pro": "NYJ",
-    "slot": "D/ST",
-    "status": null,
+    "pid": 3116389,
+    "name": "Samaje Perine",
+    "pos": "RB",
+    "pro": "CIN",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4682745,
-    "name": "Jaylen Wright",
+    "pid": 4241474,
+    "name": "Brian Robinson Jr.",
     "pos": "RB",
-    "pro": "MIA",
+    "pro": "ATL",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": -16024,
+    "name": "Chargers D/ST",
+    "pos": "D/ST",
+    "pro": "LAC",
+    "slot": "D/ST",
+    "status": null,
     "injured": false
   },
   {
@@ -1575,34 +1575,12 @@
   {
     "fteam": "CTE",
     "fteam_id": 16,
-    "pid": -16009,
-    "name": "Packers D/ST",
-    "pos": "D/ST",
-    "pro": "GB",
-    "slot": "BE",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "CTE",
-    "fteam_id": 16,
     "pid": -16012,
     "name": "Chiefs D/ST",
     "pos": "D/ST",
     "pro": "KC",
-    "slot": "D/ST",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "CTE",
-    "fteam_id": 16,
-    "pid": 4696044,
-    "name": "Kaelon Black",
-    "pos": "RB",
-    "pro": "SF",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": null,
     "injured": false
   },
   {
@@ -1612,6 +1590,28 @@
     "name": "Emanuel Wilson",
     "pos": "RB",
     "pro": "SEA",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "CTE",
+    "fteam_id": 16,
+    "pid": -16034,
+    "name": "Texans D/ST",
+    "pos": "D/ST",
+    "pro": "HOU",
+    "slot": "D/ST",
+    "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "CTE",
+    "fteam_id": 16,
+    "pid": 4249087,
+    "name": "Matt Gay",
+    "pos": "K",
+    "pro": "LV",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1634,7 +1634,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "pro": "PHI",
-    "slot": "BE",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1674,22 +1674,11 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": -16023,
-    "name": "Steelers D/ST",
-    "pos": "D/ST",
-    "pro": "PIT",
-    "slot": "BE",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 3915416,
     "name": "DJ Moore",
     "pos": "WR",
     "pro": "BUF",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1729,17 +1718,6 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 5081397,
-    "name": "Dylan Sampson",
-    "pos": "RB",
-    "pro": "CLE",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 4571557,
     "name": "Spencer Shrader",
     "pos": "K",
@@ -1751,32 +1729,10 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": -16025,
-    "name": "49ers D/ST",
-    "pos": "D/ST",
-    "pro": "SF",
-    "slot": "D/ST",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
     "pid": 4601080,
     "name": "Raheim Sanders",
     "pos": "RB",
     "pro": "CLE",
-    "slot": "RB",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": 5220680,
-    "name": "Ted Hurst III",
-    "pos": "WR",
-    "pro": "TB",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1784,12 +1740,56 @@
   {
     "fteam": "Chase Bank",
     "fteam_id": 17,
-    "pid": 4426338,
-    "name": "Bo Nix",
+    "pid": 4569682,
+    "name": "Audric Estime",
+    "pos": "RB",
+    "pro": "NO",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4883647,
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "pro": "TEN",
+    "slot": "WR",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4837248,
+    "name": "Fernando Mendoza",
     "pos": "QB",
-    "pro": "DEN",
+    "pro": "LV",
     "slot": "QB",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": 4699354,
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "pro": "ARI",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Chase Bank",
+    "fteam_id": 17,
+    "pid": -16018,
+    "name": "Saints D/ST",
+    "pos": "D/ST",
+    "pro": "NO",
+    "slot": "D/ST",
+    "status": null,
     "injured": false
   }
 ]
