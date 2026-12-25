@@ -29,7 +29,7 @@
     "pos": "WR",
     "pro": "NO",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -227,7 +227,7 @@
     "pos": "QB",
     "pro": "CIN",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -491,7 +491,7 @@
     "pos": "QB",
     "pro": "JAX",
     "slot": "QB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -535,7 +535,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -634,7 +634,7 @@
     "pos": "WR",
     "pro": "WSH",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -722,7 +722,7 @@
     "pos": "RB",
     "pro": "GB",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -843,8 +843,8 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -1096,8 +1096,8 @@
     "pos": "RB",
     "pro": "ARI",
     "slot": "IR",
-    "status": "INJURY_RESERVE",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Mikeeee",
@@ -1151,7 +1151,7 @@
     "pos": "RB",
     "pro": "MIN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1283,7 +1283,7 @@
     "pos": "TE",
     "pro": "LV",
     "slot": "TE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1305,7 +1305,7 @@
     "pos": "WR",
     "pro": "GB",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1349,7 +1349,7 @@
     "pos": "WR",
     "pro": "CAR",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1404,7 +1404,7 @@
     "pos": "RB",
     "pro": "CIN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1430,7 +1430,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4374302,
     "name": "Amon-Ra St. Brown",
@@ -1441,7 +1441,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4241389,
     "name": "CeeDee Lamb",
@@ -1452,7 +1452,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4427366,
     "name": "Breece Hall",
@@ -1463,7 +1463,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 3916387,
     "name": "Lamar Jackson",
@@ -1474,7 +1474,7 @@
     "injured": true
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4596448,
     "name": "Bucky Irving",
@@ -1485,29 +1485,29 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4569173,
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "pro": "NE",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "QUESTIONABLE",
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 3953687,
     "name": "Brandon Aubrey",
     "pos": "K",
     "pro": "DAL",
-    "slot": "BE",
+    "slot": "K",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 15847,
     "name": "Travis Kelce",
@@ -1518,18 +1518,18 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4426385,
     "name": "Zach Charbonnet",
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 3045147,
     "name": "James Conner",
@@ -1540,7 +1540,7 @@
     "injured": true
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 2577417,
     "name": "Dak Prescott",
@@ -1551,7 +1551,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 5083076,
     "name": "Harold Fannin Jr.",
@@ -1562,18 +1562,7 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
-    "fteam_id": 16,
-    "pid": 4372016,
-    "name": "Jaylen Waddle",
-    "pos": "WR",
-    "pro": "DEN",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": -16012,
     "name": "Chiefs D/ST",
@@ -1584,18 +1573,18 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": 4887558,
     "name": "Emanuel Wilson",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "RB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
     "pid": -16034,
     "name": "Texans D/ST",
@@ -1606,13 +1595,24 @@
     "injured": false
   },
   {
-    "fteam": "CTE",
+    "fteam": "U might jus get hit w that RICO",
     "fteam_id": 16,
-    "pid": 4249087,
-    "name": "Matt Gay",
-    "pos": "K",
-    "pro": "LV",
-    "slot": "K",
+    "pid": 4038815,
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "pro": "PIT",
+    "slot": "RB/WR",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "U might jus get hit w that RICO",
+    "fteam_id": 16,
+    "pid": 5123663,
+    "name": "Isaac TeSlaa",
+    "pos": "WR",
+    "pro": "DET",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1659,17 +1659,6 @@
     "slot": "TE",
     "status": "ACTIVE",
     "injured": false
-  },
-  {
-    "fteam": "Chase Bank",
-    "fteam_id": 17,
-    "pid": 4431452,
-    "name": "Drake Maye",
-    "pos": "QB",
-    "pro": "NE",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
   },
   {
     "fteam": "Chase Bank",

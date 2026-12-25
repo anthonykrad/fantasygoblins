@@ -123,8 +123,8 @@
       "fgAtt": 0,
       "patMade": 0,
       "patAtt": 0,
-      "sacks": 7.22,
-      "defInt": 2.33,
+      "sacks": 7.21,
+      "defInt": 2.35,
       "defTD": 0.29,
       "ptsAllowed": 212.1,
       "ydsAllowed": 961.2,
@@ -215,10 +215,10 @@
       "passComp": 69.5,
       "passYds": 776.0,
       "passTD": 5.91,
-      "passInt": 1.8,
+      "passInt": 1.78,
       "rushAtt": 8.8,
       "rushYds": 42.6,
-      "rushTD": 0.16,
+      "rushTD": 0.17,
       "targets": 0,
       "receptions": 0,
       "recYds": 0,
@@ -232,7 +232,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 0.16
+      "totalTD": 0.17
     },
     "Zay Flowers": {
       "pos": "WR",
@@ -377,7 +377,7 @@
       "rushTD": 0.55,
       "targets": 3.7,
       "receptions": 2.9,
-      "recYds": 22.7,
+      "recYds": 22.8,
       "recTD": 0.12,
       "fgMade": 0,
       "fgAtt": 0,
@@ -689,7 +689,7 @@
       "rushTD": 0.01,
       "targets": 33.8,
       "receptions": 21.7,
-      "recYds": 278.2,
+      "recYds": 278.3,
       "recTD": 1.65,
       "fgMade": 0,
       "fgAtt": 0,
@@ -967,7 +967,7 @@
       "pro": 9,
       "passAtt": 113.1,
       "passComp": 70.2,
-      "passYds": 815.0,
+      "passYds": 815.1,
       "passTD": 5.89,
       "passInt": 2.4,
       "rushAtt": 4.8,
@@ -1131,7 +1131,7 @@
       "rushTD": 0,
       "targets": 22.5,
       "receptions": 14.3,
-      "recYds": 203.4,
+      "recYds": 204.0,
       "recTD": 1.47,
       "fgMade": 0,
       "fgAtt": 0,
@@ -1365,7 +1365,7 @@
       "rushTD": 0,
       "targets": 13.4,
       "receptions": 8.0,
-      "recYds": 115.0,
+      "recYds": 114.9,
       "recTD": 0.98,
       "fgMade": 0,
       "fgAtt": 0,
@@ -1521,7 +1521,7 @@
       "rushTD": 0.07,
       "targets": 20.1,
       "receptions": 12.3,
-      "recYds": 169.7,
+      "recYds": 169.8,
       "recTD": 0.64,
       "fgMade": 0,
       "fgAtt": 0,
@@ -1571,9 +1571,9 @@
       "rushAtt": 0,
       "rushYds": 0,
       "rushTD": 0,
-      "targets": 20.1,
-      "receptions": 14.4,
-      "recYds": 170.0,
+      "targets": 20.5,
+      "receptions": 14.7,
+      "recYds": 173.2,
       "recTD": 1.37,
       "fgMade": 0,
       "fgAtt": 0,
@@ -1703,7 +1703,7 @@
       "rushTD": 1.75,
       "targets": 11.0,
       "receptions": 8.3,
-      "recYds": 60.0,
+      "recYds": 60.1,
       "recTD": 0.63,
       "fgMade": 0,
       "fgAtt": 0,
@@ -1936,9 +1936,9 @@
       "rushYds": 0,
       "rushTD": 0,
       "targets": 22.3,
-      "receptions": 14.5,
-      "recYds": 175.9,
-      "recTD": 1.0,
+      "receptions": 14.6,
+      "recYds": 175.7,
+      "recTD": 0.97,
       "fgMade": 0,
       "fgAtt": 0,
       "patMade": 0,
@@ -1948,7 +1948,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 1.0
+      "totalTD": 0.97
     },
     "Broncos D/ST": {
       "pos": "D/ST",
@@ -1969,11 +1969,11 @@
       "fgAtt": 0,
       "patMade": 0,
       "patAtt": 0,
-      "sacks": 9.3,
+      "sacks": 9.27,
       "defInt": 2.67,
       "defTD": 0.27,
       "ptsAllowed": 233.6,
-      "ydsAllowed": 1008.8,
+      "ydsAllowed": 1009.1,
       "totalTD": 0
     },
     "Tank Dell": {
@@ -1984,13 +1984,13 @@
       "passYds": 0,
       "passTD": 0,
       "passInt": 0,
-      "rushAtt": 1.4,
-      "rushYds": 7.2,
-      "rushTD": 0.04,
-      "targets": 14.1,
-      "receptions": 9.7,
-      "recYds": 119.5,
-      "recTD": 0.71,
+      "rushAtt": 0.9,
+      "rushYds": 4.7,
+      "rushTD": 0.03,
+      "targets": 9.7,
+      "receptions": 6.7,
+      "recYds": 80.6,
+      "recTD": 0.51,
       "fgMade": 0,
       "fgAtt": 0,
       "patMade": 0,
@@ -2000,7 +2000,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 0.75
+      "totalTD": 0.54
     },
     "Drake London": {
       "pos": "WR",
@@ -2067,7 +2067,7 @@
       "rushTD": 0,
       "targets": 13.4,
       "receptions": 10.3,
-      "recYds": 98.0,
+      "recYds": 97.9,
       "recTD": 0.71,
       "fgMade": 0,
       "fgAtt": 0,
@@ -2249,7 +2249,7 @@
       "rushTD": 3.25,
       "targets": 11.2,
       "receptions": 9.0,
-      "recYds": 69.2,
+      "recYds": 69.4,
       "recTD": 0.41,
       "fgMade": 0,
       "fgAtt": 0,
@@ -2660,13 +2660,13 @@
       "passYds": 0,
       "passTD": 0,
       "passInt": 0,
-      "rushAtt": 11.5,
-      "rushYds": 49.7,
-      "rushTD": 0.26,
-      "targets": 1.8,
-      "receptions": 1.3,
-      "recYds": 9.4,
-      "recTD": 0.05,
+      "rushAtt": 7.8,
+      "rushYds": 33.8,
+      "rushTD": 0.18,
+      "targets": 1.2,
+      "receptions": 0.9,
+      "recYds": 6.2,
+      "recTD": 0.03,
       "fgMade": 0,
       "fgAtt": 0,
       "patMade": 0,
@@ -2676,7 +2676,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 0.31
+      "totalTD": 0.21
     },
     "Jameson Williams": {
       "pos": "WR",
@@ -2743,7 +2743,7 @@
       "rushTD": 0.6,
       "targets": 15.1,
       "receptions": 13.0,
-      "recYds": 109.9,
+      "recYds": 109.8,
       "recTD": 0.66,
       "fgMade": 0,
       "fgAtt": 0,
@@ -2763,7 +2763,7 @@
       "passComp": 61.6,
       "passYds": 655.2,
       "passTD": 3.21,
-      "passInt": 2.53,
+      "passInt": 2.54,
       "rushAtt": 4.9,
       "rushYds": 5.3,
       "rushTD": 0.08,
@@ -2957,11 +2957,11 @@
       "fgAtt": 0,
       "patMade": 0,
       "patAtt": 0,
-      "sacks": 7.35,
+      "sacks": 7.31,
       "defInt": 2.41,
       "defTD": 0.28,
       "ptsAllowed": 269.4,
-      "ydsAllowed": 1086.4,
+      "ydsAllowed": 1086.8,
       "totalTD": 0
     },
     "Anthony Richardson Sr.": {
@@ -2995,7 +2995,7 @@
       "pro": 2,
       "passAtt": 87.9,
       "passComp": 56.5,
-      "passYds": 735.9,
+      "passYds": 736.0,
       "passTD": 5.37,
       "passInt": 2.66,
       "rushAtt": 21.5,
@@ -3081,7 +3081,7 @@
       "rushTD": 0,
       "targets": 27.5,
       "receptions": 16.5,
-      "recYds": 232.4,
+      "recYds": 232.5,
       "recTD": 1.58,
       "fgMade": 0,
       "fgAtt": 0,
@@ -3185,7 +3185,7 @@
       "rushTD": 0.04,
       "targets": 18.7,
       "receptions": 12.0,
-      "recYds": 166.5,
+      "recYds": 167.0,
       "recTD": 1.09,
       "fgMade": 0,
       "fgAtt": 0,
@@ -3518,13 +3518,13 @@
       "passYds": 0,
       "passTD": 0,
       "passInt": 0,
-      "rushAtt": 45.1,
-      "rushYds": 185.2,
-      "rushTD": 1.33,
-      "targets": 14.3,
-      "receptions": 10.9,
-      "recYds": 87.2,
-      "recTD": 0.36,
+      "rushAtt": 46.6,
+      "rushYds": 191.2,
+      "rushTD": 1.37,
+      "targets": 14.6,
+      "receptions": 11.2,
+      "recYds": 89.1,
+      "recTD": 0.37,
       "fgMade": 0,
       "fgAtt": 0,
       "patMade": 0,
@@ -3534,7 +3534,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 1.69
+      "totalTD": 1.74
     },
     "Brandon Aubrey": {
       "pos": "K",
@@ -3692,32 +3692,6 @@
       "ydsAllowed": 0,
       "totalTD": 0.62
     },
-    "Jaylen Waddle": {
-      "pos": "WR",
-      "pro": 7,
-      "passAtt": 0,
-      "passComp": 0,
-      "passYds": 0,
-      "passTD": 0,
-      "passInt": 0,
-      "rushAtt": 0.8,
-      "rushYds": 4.7,
-      "rushTD": 0.04,
-      "targets": 17.0,
-      "receptions": 10.0,
-      "recYds": 137.7,
-      "recTD": 0.85,
-      "fgMade": 0,
-      "fgAtt": 0,
-      "patMade": 0,
-      "patAtt": 0,
-      "sacks": 0,
-      "defInt": 0,
-      "defTD": 0,
-      "ptsAllowed": 0,
-      "ydsAllowed": 0,
-      "totalTD": 0.89
-    },
     "Chiefs D/ST": {
       "pos": "D/ST",
       "pro": 12,
@@ -3796,9 +3770,35 @@
       "ydsAllowed": 982.2,
       "totalTD": 0
     },
-    "Matt Gay": {
-      "pos": "K",
-      "pro": 13,
+    "Rico Dowdle": {
+      "pos": "RB",
+      "pro": 23,
+      "passAtt": 0,
+      "passComp": 0,
+      "passYds": 0,
+      "passTD": 0,
+      "passInt": 0,
+      "rushAtt": 34.6,
+      "rushYds": 143.1,
+      "rushTD": 0.49,
+      "targets": 7.2,
+      "receptions": 5.6,
+      "recYds": 38.0,
+      "recTD": 0.22,
+      "fgMade": 0,
+      "fgAtt": 0,
+      "patMade": 0,
+      "patAtt": 0,
+      "sacks": 0,
+      "defInt": 0,
+      "defTD": 0,
+      "ptsAllowed": 0,
+      "ydsAllowed": 0,
+      "totalTD": 0.71
+    },
+    "Isaac TeSlaa": {
+      "pos": "WR",
+      "pro": 8,
       "passAtt": 0,
       "passComp": 0,
       "passYds": 0,
@@ -3807,20 +3807,20 @@
       "rushAtt": 0,
       "rushYds": 0,
       "rushTD": 0,
-      "targets": 0,
-      "receptions": 0,
-      "recYds": 0,
-      "recTD": 0,
-      "fgMade": 6.9,
-      "fgAtt": 8.0,
-      "patMade": 6.2,
-      "patAtt": 6.4,
+      "targets": 8.0,
+      "receptions": 4.1,
+      "recYds": 64.4,
+      "recTD": 0.65,
+      "fgMade": 0,
+      "fgAtt": 0,
+      "patMade": 0,
+      "patAtt": 0,
       "sacks": 0,
       "defInt": 0,
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 0
+      "totalTD": 0.65
     },
     "Ja'Marr Chase": {
       "pos": "WR",
@@ -3926,32 +3926,6 @@
       "ydsAllowed": 0,
       "totalTD": 0.36
     },
-    "Drake Maye": {
-      "pos": "QB",
-      "pro": 17,
-      "passAtt": 0,
-      "passComp": 0,
-      "passYds": 0,
-      "passTD": 0,
-      "passInt": 0,
-      "rushAtt": 0,
-      "rushYds": 0,
-      "rushTD": 0,
-      "targets": 0,
-      "receptions": 0,
-      "recYds": 0,
-      "recTD": 0,
-      "fgMade": 0,
-      "fgAtt": 0,
-      "patMade": 0,
-      "patAtt": 0,
-      "sacks": 0,
-      "defInt": 0,
-      "defTD": 0,
-      "ptsAllowed": 0,
-      "ydsAllowed": 0,
-      "totalTD": 0
-    },
     "DJ Moore": {
       "pos": "WR",
       "pro": 2,
@@ -3963,7 +3937,7 @@
       "rushAtt": 1.8,
       "rushYds": 9.0,
       "rushTD": 0.08,
-      "targets": 19.5,
+      "targets": 19.6,
       "receptions": 12.3,
       "recYds": 195.0,
       "recTD": 1.48,
@@ -4451,13 +4425,13 @@
     "C.J. Stroud": {
       "pos": "QB",
       "pro": 34,
-      "passAtt": 523.0,
-      "passComp": 332.0,
-      "passYds": 3729.0,
-      "passTD": 27.0,
+      "passAtt": 551.0,
+      "passComp": 348.0,
+      "passYds": 3843.0,
+      "passTD": 29.0,
       "passInt": 8.0,
-      "rushAtt": 41.0,
-      "rushYds": 203.0,
+      "rushAtt": 46.0,
+      "rushYds": 218.0,
       "rushTD": 1.0,
       "targets": 0,
       "receptions": 0,
@@ -5291,9 +5265,9 @@
       "rushAtt": 0,
       "rushYds": 0,
       "rushTD": 0,
-      "targets": 86.0,
-      "receptions": 50.0,
-      "recYds": 710.0,
+      "targets": 93.0,
+      "receptions": 53.0,
+      "recYds": 754.0,
       "recTD": 6.0,
       "fgMade": 0,
       "fgAtt": 0,
@@ -5808,12 +5782,12 @@
       "passYds": 0,
       "passTD": 0,
       "passInt": 0,
-      "rushAtt": 2.0,
-      "rushYds": 12.0,
+      "rushAtt": 3.0,
+      "rushYds": 17.0,
       "rushTD": 0,
-      "targets": 91.0,
-      "receptions": 61.0,
-      "recYds": 773.0,
+      "targets": 96.0,
+      "receptions": 64.0,
+      "recYds": 781.0,
       "recTD": 6.0,
       "fgMade": 0,
       "fgAtt": 0,
@@ -6023,10 +5997,10 @@
       "receptions": 0,
       "recYds": 0,
       "recTD": 0,
-      "fgMade": 30.0,
-      "fgAtt": 33.0,
-      "patMade": 32.0,
-      "patAtt": 32.0,
+      "fgMade": 31.0,
+      "fgAtt": 36.0,
+      "patMade": 34.0,
+      "patAtt": 34.0,
       "sacks": 0,
       "defInt": 0,
       "defTD": 0,
@@ -6692,12 +6666,12 @@
       "passYds": 0,
       "passTD": 0,
       "passInt": 0,
-      "rushAtt": 34.0,
-      "rushYds": 109.0,
-      "rushTD": 1.0,
-      "targets": 5.0,
-      "receptions": 3.0,
-      "recYds": 10.0,
+      "rushAtt": 46.0,
+      "rushYds": 178.0,
+      "rushTD": 2.0,
+      "targets": 7.0,
+      "receptions": 5.0,
+      "recYds": -2.0,
       "recTD": 0,
       "fgMade": 0,
       "fgAtt": 0,
@@ -6708,7 +6682,7 @@
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 1.0
+      "totalTD": 2.0
     },
     "Pat Bryant": {
       "pos": "WR",
@@ -7932,32 +7906,6 @@
       "ydsAllowed": 0,
       "totalTD": 5.0
     },
-    "Jaylen Waddle": {
-      "pos": "WR",
-      "pro": 7,
-      "passAtt": 0,
-      "passComp": 0,
-      "passYds": 0,
-      "passTD": 0,
-      "passInt": 0,
-      "rushAtt": 4.0,
-      "rushYds": 35.0,
-      "rushTD": 0,
-      "targets": 83.0,
-      "receptions": 50.0,
-      "recYds": 566.0,
-      "recTD": 3.0,
-      "fgMade": 0,
-      "fgAtt": 0,
-      "patMade": 0,
-      "patAtt": 0,
-      "sacks": 0,
-      "defInt": 0,
-      "defTD": 0,
-      "ptsAllowed": 0,
-      "ydsAllowed": 0,
-      "totalTD": 3.0
-    },
     "Chiefs D/ST": {
       "pos": "D/ST",
       "pro": 12,
@@ -8029,16 +7977,42 @@
       "fgAtt": 0,
       "patMade": 0,
       "patAtt": 0,
-      "sacks": 39.0,
+      "sacks": 42.0,
       "defInt": 8.0,
       "defTD": 0,
-      "ptsAllowed": 296.0,
-      "ydsAllowed": 4534.0,
+      "ptsAllowed": 309.0,
+      "ydsAllowed": 4751.0,
       "totalTD": 0
     },
-    "Matt Gay": {
-      "pos": "K",
-      "pro": 13,
+    "Rico Dowdle": {
+      "pos": "RB",
+      "pro": 23,
+      "passAtt": 0,
+      "passComp": 0,
+      "passYds": 0,
+      "passTD": 0,
+      "passInt": 0,
+      "rushAtt": 87.0,
+      "rushYds": 332.0,
+      "rushTD": 1.0,
+      "targets": 33.0,
+      "receptions": 27.0,
+      "recYds": 132.0,
+      "recTD": 0,
+      "fgMade": 0,
+      "fgAtt": 0,
+      "patMade": 0,
+      "patAtt": 0,
+      "sacks": 0,
+      "defInt": 0,
+      "defTD": 0,
+      "ptsAllowed": 0,
+      "ydsAllowed": 0,
+      "totalTD": 1.0
+    },
+    "Isaac TeSlaa": {
+      "pos": "WR",
+      "pro": 8,
       "passAtt": 0,
       "passComp": 0,
       "passYds": 0,
@@ -8047,20 +8021,20 @@
       "rushAtt": 0,
       "rushYds": 0,
       "rushTD": 0,
-      "targets": 0,
-      "receptions": 0,
-      "recYds": 0,
-      "recTD": 0,
-      "fgMade": 32.0,
-      "fgAtt": 35.0,
-      "patMade": 29.0,
-      "patAtt": 29.0,
+      "targets": 36.0,
+      "receptions": 16.0,
+      "recYds": 273.0,
+      "recTD": 2.0,
+      "fgMade": 0,
+      "fgAtt": 0,
+      "patMade": 0,
+      "patAtt": 0,
       "sacks": 0,
       "defInt": 0,
       "defTD": 0,
       "ptsAllowed": 0,
       "ydsAllowed": 0,
-      "totalTD": 0
+      "totalTD": 2.0
     },
     "Ja'Marr Chase": {
       "pos": "WR",
@@ -8155,32 +8129,6 @@
       "receptions": 58.0,
       "recYds": 460.0,
       "recTD": 2.0,
-      "fgMade": 0,
-      "fgAtt": 0,
-      "patMade": 0,
-      "patAtt": 0,
-      "sacks": 0,
-      "defInt": 0,
-      "defTD": 0,
-      "ptsAllowed": 0,
-      "ydsAllowed": 0,
-      "totalTD": 3.0
-    },
-    "Drake Maye": {
-      "pos": "QB",
-      "pro": 17,
-      "passAtt": 276.0,
-      "passComp": 181.0,
-      "passYds": 2330.0,
-      "passTD": 18.0,
-      "passInt": 11.0,
-      "rushAtt": 48.0,
-      "rushYds": 230.0,
-      "rushTD": 3.0,
-      "targets": 0,
-      "receptions": 0,
-      "recYds": 0,
-      "recTD": 0,
       "fgMade": 0,
       "fgAtt": 0,
       "patMade": 0,
@@ -8505,7 +8453,8 @@
       "15": 9.6
     },
     "C.J. Stroud": {
-      "15": 8.9
+      "15": 8.9,
+      "16": 14.06
     },
     "Zay Flowers": {
       "15": 10.4
@@ -8601,7 +8550,8 @@
       "15": 4.1
     },
     "DeVonta Smith": {
-      "15": 19.9
+      "15": 19.9,
+      "16": 7.4
     },
     "Jake Bates": {
       "15": 11.0
@@ -8661,7 +8611,8 @@
       "15": 30.5
     },
     "Nico Collins": {
-      "15": 8.7
+      "15": 8.7,
+      "16": 4.3
     },
     "Cam Skattebo": {
       "15": 19.2
@@ -8685,7 +8636,8 @@
       "15": 0.0
     },
     "Ka'imi Fairbairn": {
-      "15": 6.0
+      "15": 6.0,
+      "16": 4.0
     },
     "Chris Olave": {
       "15": 19.4
@@ -8709,7 +8661,8 @@
       "15": 5.0
     },
     "Tank Dell": {
-      "15": 11.8
+      "15": 11.8,
+      "16": 0.0
     },
     "Drake London": {
       "15": 0.0
@@ -8763,7 +8716,8 @@
       "15": 2.0
     },
     "Tank Bigsby": {
-      "15": 1.3
+      "15": 1.3,
+      "16": 13.7
     },
     "Pat Bryant": {
       "15": 21.4
@@ -8905,9 +8859,6 @@
     "Harold Fannin Jr.": {
       "15": 18.4
     },
-    "Jaylen Waddle": {
-      "15": 10.4
-    },
     "Chiefs D/ST": {
       "15": 6.0
     },
@@ -8915,25 +8866,27 @@
       "15": 11.6
     },
     "Texans D/ST": {
-      "15": 6.0
+      "15": 6.0,
+      "16": 10.0
     },
-    "Matt Gay": {
-      "15": 14.0
+    "Rico Dowdle": {
+      "15": 6.8
+    },
+    "Isaac TeSlaa": {
+      "15": 1.8
     },
     "Ja'Marr Chase": {
       "15": 27.1
     },
     "Saquon Barkley": {
-      "15": 7.6
+      "15": 7.6,
+      "16": 0.0
     },
     "Davante Adams": {
       "15": 0.0
     },
     "Tyler Warren": {
       "15": 12.5
-    },
-    "Drake Maye": {
-      "15": 0.0
     },
     "DJ Moore": {
       "15": 29.3
