@@ -40,7 +40,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -73,8 +73,8 @@
     "pos": "WR",
     "pro": "TEN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "IM HIM",
@@ -139,8 +139,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "RB/WR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "IM HIM",
@@ -259,7 +259,7 @@
     "name": "Jonah Coleman",
     "pos": "RB",
     "pro": "DEN",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -281,7 +281,7 @@
     "name": "Omarion Hampton",
     "pos": "RB",
     "pro": "LAC",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -601,8 +601,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "WR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "A win is likely",
@@ -623,7 +623,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "RB/WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -854,8 +854,8 @@
     "pos": "WR",
     "pro": "ATL",
     "slot": "WR",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -909,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -997,7 +997,7 @@
     "pos": "TE",
     "pro": "BUF",
     "slot": "TE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1019,7 +1019,7 @@
     "pos": "RB",
     "pro": "CHI",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1061,7 +1061,7 @@
     "pid": 3116385,
     "name": "Joe Mixon",
     "pos": "RB",
-    "pro": "FA",
+    "pro": "SEA",
     "slot": "BE",
     "status": "ACTIVE",
     "injured": false
@@ -1096,7 +1096,7 @@
     "pos": "RB",
     "pro": "ARI",
     "slot": "IR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1118,7 +1118,7 @@
     "pos": "RB",
     "pro": "CLE",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1195,7 +1195,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1370,9 +1370,9 @@
     "name": "Bijan Robinson",
     "pos": "RB",
     "pro": "ATL",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "slot": "BE",
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "You let me in now you pay ",
@@ -1392,7 +1392,7 @@
     "name": "Sean Tucker",
     "pos": "RB",
     "pro": "TB",
-    "slot": "RB/WR",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1414,7 +1414,7 @@
     "name": "Brian Robinson Jr.",
     "pos": "RB",
     "pro": "ATL",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1481,8 +1481,8 @@
     "pos": "RB",
     "pro": "TB",
     "slot": "BE",
-    "status": "DOUBTFUL",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "U might jus get hit w that RICO",
@@ -1513,7 +1513,7 @@
     "name": "Travis Kelce",
     "pos": "TE",
     "pro": "KC",
-    "slot": "BE",
+    "slot": "TE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1557,7 +1557,7 @@
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "pro": "CLE",
-    "slot": "TE",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1579,7 +1579,7 @@
     "name": "Emanuel Wilson",
     "pos": "RB",
     "pro": "SEA",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1601,7 +1601,7 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "pro": "PIT",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1668,7 +1668,7 @@
     "pos": "WR",
     "pro": "BUF",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
