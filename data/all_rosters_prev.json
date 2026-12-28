@@ -61,7 +61,7 @@
     "name": "Josh Downs",
     "pos": "WR",
     "pro": "KC",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -138,7 +138,7 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "pro": "SF",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "OUT",
     "injured": true
   },
@@ -310,17 +310,6 @@
   {
     "fteam": "Team Josh",
     "fteam_id": 9,
-    "pid": 4362081,
-    "name": "Cameron Dicker",
-    "pos": "K",
-    "pro": "LAC",
-    "slot": "K",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Team Josh",
-    "fteam_id": 9,
     "pid": 4570037,
     "name": "Terrance Ferguson",
     "pos": "TE",
@@ -359,6 +348,17 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Team Josh",
+    "fteam_id": 9,
+    "pid": 4249087,
+    "name": "Matt Gay",
+    "pos": "K",
+    "pro": "LV",
+    "slot": "K",
     "status": "ACTIVE",
     "injured": false
   },
@@ -600,7 +600,7 @@
     "name": "Mike Evans",
     "pos": "WR",
     "pro": "SF",
-    "slot": "WR",
+    "slot": "BE",
     "status": "OUT",
     "injured": true
   },
@@ -633,7 +633,7 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "pro": "WSH",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1019,7 +1019,7 @@
     "pos": "RB",
     "pro": "CHI",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1326,9 +1326,9 @@
     "name": "Chase Brown",
     "pos": "RB",
     "pro": "CIN",
-    "slot": "RB",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "slot": "BE",
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "You let me in now you pay ",
@@ -1349,7 +1349,7 @@
     "pos": "WR",
     "pro": "CAR",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1403,7 +1403,7 @@
     "name": "Samaje Perine",
     "pos": "RB",
     "pro": "CIN",
-    "slot": "BE",
+    "slot": "RB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1492,7 +1492,7 @@
     "pos": "RB",
     "pro": "NE",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
