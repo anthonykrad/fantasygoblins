@@ -73,8 +73,8 @@
     "pos": "WR",
     "pro": "TEN",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "IM HIM",
@@ -139,8 +139,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "IM HIM",
@@ -601,8 +601,8 @@
     "pos": "WR",
     "pro": "SF",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "A win is likely",
@@ -843,8 +843,8 @@
     "pos": "WR",
     "pro": "HOU",
     "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -854,8 +854,8 @@
     "pos": "WR",
     "pro": "ATL",
     "slot": "WR",
-    "status": "OUT",
-    "injured": true
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "Putt putt Winner 2x CHAMP",
@@ -1326,9 +1326,9 @@
     "name": "Chase Brown",
     "pos": "RB",
     "pro": "CIN",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "RB/WR",
+    "status": "ACTIVE",
+    "injured": false
   },
   {
     "fteam": "You let me in now you pay ",
@@ -1370,9 +1370,9 @@
     "name": "Bijan Robinson",
     "pos": "RB",
     "pro": "ATL",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
+    "slot": "RB",
+    "status": "QUESTIONABLE",
+    "injured": false
   },
   {
     "fteam": "You let me in now you pay ",
@@ -1403,8 +1403,8 @@
     "name": "Samaje Perine",
     "pos": "RB",
     "pro": "CIN",
-    "slot": "RB",
-    "status": "ACTIVE",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1414,34 +1414,23 @@
     "name": "Brian Robinson Jr.",
     "pos": "RB",
     "pro": "ATL",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
-    "pid": -16024,
-    "name": "Chargers D/ST",
-    "pos": "D/ST",
-    "pro": "LAC",
-    "slot": "D/ST",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 4374302,
     "name": "Amon-Ra St. Brown",
     "pos": "WR",
     "pro": "DET",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 4241389,
     "name": "CeeDee Lamb",
@@ -1452,7 +1441,7 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 4427366,
     "name": "Breece Hall",
@@ -1463,40 +1452,18 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
-    "fteam_id": 16,
-    "pid": 3916387,
-    "name": "Lamar Jackson",
-    "pos": "QB",
-    "pro": "BAL",
-    "slot": "IR",
-    "status": "INJURY_RESERVE",
-    "injured": true
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
-    "fteam_id": 16,
-    "pid": 4596448,
-    "name": "Bucky Irving",
-    "pos": "RB",
-    "pro": "TB",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 4569173,
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "pro": "NE",
-    "slot": "RB",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 3953687,
     "name": "Brandon Aubrey",
@@ -1507,7 +1474,7 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 15847,
     "name": "Travis Kelce",
@@ -1518,18 +1485,7 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
-    "fteam_id": 16,
-    "pid": 4426385,
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "pro": "SEA",
-    "slot": "BE",
-    "status": "OUT",
-    "injured": true
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 3045147,
     "name": "James Conner",
@@ -1540,7 +1496,7 @@
     "injured": true
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 2577417,
     "name": "Dak Prescott",
@@ -1551,7 +1507,7 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 5083076,
     "name": "Harold Fannin Jr.",
@@ -1562,40 +1518,40 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": -16012,
     "name": "Chiefs D/ST",
     "pos": "D/ST",
     "pro": "KC",
-    "slot": "BE",
-    "status": null,
-    "injured": false
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
-    "fteam_id": 16,
-    "pid": 4887558,
-    "name": "Emanuel Wilson",
-    "pos": "RB",
-    "pro": "SEA",
-    "slot": "RB/WR",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Broken rib Amon Ra ",
-    "fteam_id": 16,
-    "pid": -16034,
-    "name": "Texans D/ST",
-    "pos": "D/ST",
-    "pro": "HOU",
     "slot": "D/ST",
     "status": null,
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
+    "fteam_id": 16,
+    "pid": 4887558,
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "pro": "SEA",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": ".",
+    "fteam_id": 16,
+    "pid": -16034,
+    "name": "Texans D/ST",
+    "pos": "D/ST",
+    "pro": "HOU",
+    "slot": "BE",
+    "status": null,
+    "injured": false
+  },
+  {
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 4038815,
     "name": "Rico Dowdle",
@@ -1606,7 +1562,7 @@
     "injured": false
   },
   {
-    "fteam": "Broken rib Amon Ra ",
+    "fteam": ".",
     "fteam_id": 16,
     "pid": 5123663,
     "name": "Isaac TeSlaa",
@@ -1634,7 +1590,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "pro": "PHI",
-    "slot": "BE",
+    "slot": "IR",
     "status": "INJURY_RESERVE",
     "injured": true
   },
@@ -1690,18 +1646,7 @@
     "pos": "RB",
     "pro": "DET",
     "slot": "RB",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Jahmyr Gibbs",
-    "fteam_id": 17,
-    "pid": 4576297,
-    "name": "AJ Barner",
-    "pos": "TE",
-    "pro": "SEA",
-    "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1733,7 +1678,7 @@
     "name": "Elic Ayomanor",
     "pos": "WR",
     "pro": "TEN",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1755,7 +1700,7 @@
     "name": "Harrison Wallace III",
     "pos": "WR",
     "pro": "ARI",
-    "slot": "BE",
+    "slot": "WR",
     "status": "ACTIVE",
     "injured": false
   },

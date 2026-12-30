@@ -535,7 +535,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -600,7 +600,7 @@
     "name": "Mike Evans",
     "pos": "WR",
     "pro": "SF",
-    "slot": "BE",
+    "slot": "WR",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -622,7 +622,7 @@
     "name": "KC Concepcion",
     "pos": "WR",
     "pro": "CLE",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -633,8 +633,8 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "pro": "WSH",
-    "slot": "WR",
-    "status": "ACTIVE",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -644,7 +644,7 @@
     "name": "Jordan Addison",
     "pos": "WR",
     "pro": "MIN",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1019,8 +1019,8 @@
     "pos": "RB",
     "pro": "CHI",
     "slot": "BE",
-    "status": "DOUBTFUL",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "Till The Fat Lady Sings ",
@@ -1419,6 +1419,17 @@
     "injured": false
   },
   {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": -16025,
+    "name": "49ers D/ST",
+    "pos": "D/ST",
+    "pro": "SF",
+    "slot": "D/ST",
+    "status": null,
+    "injured": false
+  },
+  {
     "fteam": ".",
     "fteam_id": 16,
     "pid": 4374302,
@@ -1696,10 +1707,32 @@
   {
     "fteam": "Jahmyr Gibbs",
     "fteam_id": 17,
-    "pid": 4699354,
-    "name": "Harrison Wallace III",
+    "pid": 2473037,
+    "name": "Jason Myers",
+    "pos": "K",
+    "pro": "SEA",
+    "slot": "K",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Jahmyr Gibbs",
+    "fteam_id": 17,
+    "pid": 4432708,
+    "name": "Marvin Harrison Jr.",
     "pos": "WR",
-    "pro": "ARI",
+    "pro": "HOU",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Jahmyr Gibbs",
+    "fteam_id": 17,
+    "pid": 4869645,
+    "name": "Caleb Douglas",
+    "pos": "WR",
+    "pro": "MIA",
     "slot": "WR",
     "status": "ACTIVE",
     "injured": false
@@ -1707,10 +1740,21 @@
   {
     "fteam": "Jahmyr Gibbs",
     "fteam_id": 17,
-    "pid": -16018,
-    "name": "Saints D/ST",
+    "pid": 5081432,
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "pro": "WSH",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Jahmyr Gibbs",
+    "fteam_id": 17,
+    "pid": -16014,
+    "name": "Rams D/ST",
     "pos": "D/ST",
-    "pro": "NO",
+    "pro": "LAR",
     "slot": "D/ST",
     "status": null,
     "injured": false
@@ -1718,11 +1762,11 @@
   {
     "fteam": "Jahmyr Gibbs",
     "fteam_id": 17,
-    "pid": 2473037,
-    "name": "Jason Myers",
-    "pos": "K",
-    "pro": "SEA",
-    "slot": "K",
+    "pid": 4360516,
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "pro": "NYG",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   }
