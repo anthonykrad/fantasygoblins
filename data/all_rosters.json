@@ -370,7 +370,7 @@
     "pos": "TE",
     "pro": "ARI",
     "slot": "TE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -447,7 +447,7 @@
     "pos": "WR",
     "pro": "PHI",
     "slot": "WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -535,7 +535,7 @@
     "pos": "RB",
     "pro": "JAX",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -909,7 +909,7 @@
     "pos": "TE",
     "pro": "ATL",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1195,7 +1195,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1371,7 +1371,7 @@
     "pos": "RB",
     "pro": "ATL",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1404,7 +1404,7 @@
     "pos": "RB",
     "pro": "CIN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1470,7 +1470,7 @@
     "pos": "RB",
     "pro": "NE",
     "slot": "RB/WR",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1547,7 +1547,7 @@
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1581,6 +1581,17 @@
     "pro": "DET",
     "slot": "BE",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": ".",
+    "fteam_id": 16,
+    "pid": 4426385,
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "pro": "SEA",
+    "slot": "RB",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1634,7 +1645,7 @@
     "name": "DJ Moore",
     "pos": "WR",
     "pro": "BUF",
-    "slot": "RB/WR",
+    "slot": "WR",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1657,7 +1668,7 @@
     "pos": "RB",
     "pro": "DET",
     "slot": "RB",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1678,8 +1689,8 @@
     "name": "Audric Estime",
     "pos": "RB",
     "pro": "NO",
-    "slot": "BE",
-    "status": "ACTIVE",
+    "slot": "RB/WR",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1733,7 +1744,7 @@
     "name": "Caleb Douglas",
     "pos": "WR",
     "pro": "MIA",
-    "slot": "WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },

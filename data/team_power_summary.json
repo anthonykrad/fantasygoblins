@@ -5,18 +5,23 @@
     "roster": 391.1
   },
   {
+    "fteam": ".",
+    "starters": 266.1,
+    "roster": 346.5
+  },
+  {
     "fteam": "Team Josh",
-    "starters": 257.9,
-    "roster": 376.8
+    "starters": 258.0,
+    "roster": 376.9
   },
   {
     "fteam": "Till The Fat Lady Sings ",
-    "starters": 256.7,
-    "roster": 363.2
+    "starters": 256.5,
+    "roster": 363.0
   },
   {
     "fteam": "Jahmyr Gibbs",
-    "starters": 250.7,
+    "starters": 246.4,
     "roster": 351.4
   },
   {
@@ -30,11 +35,6 @@
     "roster": 373.5
   },
   {
-    "fteam": ".",
-    "starters": 235.5,
-    "roster": 315.9
-  },
-  {
     "fteam": "Putt putt Winner 2x CHAMP",
     "starters": 232.7,
     "roster": 349.3
@@ -46,7 +46,7 @@
   },
   {
     "fteam": "Mikeeee",
-    "starters": 199.8,
-    "roster": 352.1
+    "starters": 199.5,
+    "roster": 351.8
   }
 ]
