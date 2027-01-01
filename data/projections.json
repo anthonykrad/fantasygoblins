@@ -8,7 +8,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 60.2
+    "percent_owned": 60.0
   },
   {
     "fteam_id": 1,
@@ -19,7 +19,7 @@
     "season_proj": 33.6,
     "wk1_proj": 13.2,
     "is_starter": false,
-    "percent_owned": 87.2
+    "percent_owned": 86.7
   },
   {
     "fteam_id": 1,
@@ -30,7 +30,7 @@
     "season_proj": 19.2,
     "wk1_proj": 9.8,
     "is_starter": false,
-    "percent_owned": 41.4
+    "percent_owned": 41.5
   },
   {
     "fteam_id": 1,
@@ -41,7 +41,7 @@
     "season_proj": 27.2,
     "wk1_proj": 12.8,
     "is_starter": true,
-    "percent_owned": 94.9
+    "percent_owned": 94.7
   },
   {
     "fteam_id": 1,
@@ -52,7 +52,7 @@
     "season_proj": 13.9,
     "wk1_proj": 6.1,
     "is_starter": true,
-    "percent_owned": 92.1
+    "percent_owned": 91.4
   },
   {
     "fteam_id": 1,
@@ -60,10 +60,10 @@
     "name": "Josh Downs",
     "pos": "WR",
     "pro": 12,
-    "season_proj": 15.6,
-    "wk1_proj": 7.6,
+    "season_proj": 16.2,
+    "wk1_proj": 8.2,
     "is_starter": true,
-    "percent_owned": 70.8
+    "percent_owned": 70.4
   },
   {
     "fteam_id": 1,
@@ -71,10 +71,10 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "pro": 10,
-    "season_proj": 30.4,
-    "wk1_proj": 14.7,
+    "season_proj": 15.7,
+    "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 91.5
+    "percent_owned": 91.4
   },
   {
     "fteam_id": 1,
@@ -85,7 +85,7 @@
     "season_proj": 28.3,
     "wk1_proj": 14.7,
     "is_starter": true,
-    "percent_owned": 98.9
+    "percent_owned": 98.8
   },
   {
     "fteam_id": 1,
@@ -96,7 +96,7 @@
     "season_proj": 37.1,
     "wk1_proj": 16.4,
     "is_starter": true,
-    "percent_owned": 84.1
+    "percent_owned": 83.5
   },
   {
     "fteam_id": 1,
@@ -115,8 +115,8 @@
     "name": "George Kittle",
     "pos": "TE",
     "pro": 25,
-    "season_proj": 25.1,
-    "wk1_proj": 12.3,
+    "season_proj": 25.9,
+    "wk1_proj": 13.1,
     "is_starter": true,
     "percent_owned": 98.6
   },
@@ -129,7 +129,7 @@
     "season_proj": 12.4,
     "wk1_proj": 4.9,
     "is_starter": false,
-    "percent_owned": 59.0
+    "percent_owned": 56.1
   },
   {
     "fteam_id": 1,
@@ -137,8 +137,8 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "pro": 25,
-    "season_proj": 27.7,
-    "wk1_proj": 13.5,
+    "season_proj": 27.9,
+    "wk1_proj": 13.8,
     "is_starter": false,
     "percent_owned": 82.6
   },
@@ -151,7 +151,7 @@
     "season_proj": 27.0,
     "wk1_proj": 13.5,
     "is_starter": true,
-    "percent_owned": 79.4
+    "percent_owned": 80.2
   },
   {
     "fteam_id": 1,
@@ -162,7 +162,7 @@
     "season_proj": 10.2,
     "wk1_proj": 4.5,
     "is_starter": false,
-    "percent_owned": 23.4
+    "percent_owned": 23.2
   },
   {
     "fteam_id": 1,
@@ -173,7 +173,7 @@
     "season_proj": 17.2,
     "wk1_proj": 8.4,
     "is_starter": true,
-    "percent_owned": 80.6
+    "percent_owned": 79.8
   },
   {
     "fteam_id": 9,
@@ -203,8 +203,8 @@
     "name": "Garrett Wilson",
     "pos": "WR",
     "pro": 20,
-    "season_proj": 27.8,
-    "wk1_proj": 12.8,
+    "season_proj": 29.0,
+    "wk1_proj": 14.0,
     "is_starter": false,
     "percent_owned": 95.8
   },
@@ -250,7 +250,7 @@
     "season_proj": 19.2,
     "wk1_proj": 9.6,
     "is_starter": true,
-    "percent_owned": 94.3
+    "percent_owned": 94.1
   },
   {
     "fteam_id": 9,
@@ -261,7 +261,7 @@
     "season_proj": 25.8,
     "wk1_proj": 12.6,
     "is_starter": false,
-    "percent_owned": 93.1
+    "percent_owned": 92.6
   },
   {
     "fteam_id": 9,
@@ -283,7 +283,7 @@
     "season_proj": 24.6,
     "wk1_proj": 11.4,
     "is_starter": true,
-    "percent_owned": 92.5
+    "percent_owned": 92.1
   },
   {
     "fteam_id": 9,
@@ -305,7 +305,7 @@
     "season_proj": 10.8,
     "wk1_proj": 5.2,
     "is_starter": false,
-    "percent_owned": 58.7
+    "percent_owned": 57.2
   },
   {
     "fteam_id": 9,
@@ -327,7 +327,7 @@
     "season_proj": 17.0,
     "wk1_proj": 8.2,
     "is_starter": false,
-    "percent_owned": 58.1
+    "percent_owned": 57.6
   },
   {
     "fteam_id": 9,
@@ -335,10 +335,10 @@
     "name": "Lions D/ST",
     "pos": "D/ST",
     "pro": 8,
-    "season_proj": 11.0,
+    "season_proj": 11.1,
     "wk1_proj": 4.5,
     "is_starter": true,
-    "percent_owned": 52.2
+    "percent_owned": 50.3
   },
   {
     "fteam_id": 9,
@@ -346,10 +346,10 @@
     "name": "Keenan Allen",
     "pos": "WR",
     "pro": 25,
-    "season_proj": 13.6,
-    "wk1_proj": 6.7,
+    "season_proj": 15.6,
+    "wk1_proj": 8.6,
     "is_starter": false,
-    "percent_owned": 50.1
+    "percent_owned": 50.2
   },
   {
     "fteam_id": 9,
@@ -360,7 +360,7 @@
     "season_proj": 20.1,
     "wk1_proj": 10.8,
     "is_starter": true,
-    "percent_owned": 58.7
+    "percent_owned": 60.4
   },
   {
     "fteam_id": 10,
@@ -381,8 +381,8 @@
     "pro": 18,
     "season_proj": 25.1,
     "wk1_proj": 13.1,
-    "is_starter": true,
-    "percent_owned": 88.9
+    "is_starter": false,
+    "percent_owned": 88.8
   },
   {
     "fteam_id": 10,
@@ -390,8 +390,8 @@
     "name": "Rome Odunze",
     "pos": "WR",
     "pro": 3,
-    "season_proj": 22.6,
-    "wk1_proj": 11.7,
+    "season_proj": 22.5,
+    "wk1_proj": 11.6,
     "is_starter": false,
     "percent_owned": 91.5
   },
@@ -404,7 +404,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 31.7
+    "percent_owned": 31.6
   },
   {
     "fteam_id": 10,
@@ -414,8 +414,8 @@
     "pro": 9,
     "season_proj": 35.1,
     "wk1_proj": 16.8,
-    "is_starter": false,
-    "percent_owned": 91.9
+    "is_starter": true,
+    "percent_owned": 91.7
   },
   {
     "fteam_id": 10,
@@ -437,7 +437,7 @@
     "season_proj": 20.5,
     "wk1_proj": 10.0,
     "is_starter": false,
-    "percent_owned": 88.4
+    "percent_owned": 88.3
   },
   {
     "fteam_id": 10,
@@ -448,7 +448,7 @@
     "season_proj": 29.5,
     "wk1_proj": 14.5,
     "is_starter": true,
-    "percent_owned": 96.6
+    "percent_owned": 96.5
   },
   {
     "fteam_id": 10,
@@ -459,7 +459,7 @@
     "season_proj": 17.7,
     "wk1_proj": 8.7,
     "is_starter": true,
-    "percent_owned": 71.8
+    "percent_owned": 71.2
   },
   {
     "fteam_id": 10,
@@ -470,7 +470,7 @@
     "season_proj": 34.7,
     "wk1_proj": 19.4,
     "is_starter": true,
-    "percent_owned": 99.1
+    "percent_owned": 99.2
   },
   {
     "fteam_id": 10,
@@ -480,7 +480,7 @@
     "pro": 29,
     "season_proj": 31.5,
     "wk1_proj": 14.9,
-    "is_starter": false,
+    "is_starter": true,
     "percent_owned": 97.9
   },
   {
@@ -491,8 +491,8 @@
     "pro": 30,
     "season_proj": 32.7,
     "wk1_proj": 16.0,
-    "is_starter": true,
-    "percent_owned": 91.3
+    "is_starter": false,
+    "percent_owned": 91.2
   },
   {
     "fteam_id": 10,
@@ -503,7 +503,7 @@
     "season_proj": 34.2,
     "wk1_proj": 18.1,
     "is_starter": true,
-    "percent_owned": 94.1
+    "percent_owned": 94.6
   },
   {
     "fteam_id": 10,
@@ -523,9 +523,9 @@
     "pos": "D/ST",
     "pro": 13,
     "season_proj": 8.3,
-    "wk1_proj": 7.0,
+    "wk1_proj": 7.1,
     "is_starter": true,
-    "percent_owned": 14.9
+    "percent_owned": 17.3
   },
   {
     "fteam_id": 10,
@@ -536,7 +536,7 @@
     "season_proj": 3.0,
     "wk1_proj": 1.4,
     "is_starter": false,
-    "percent_owned": 25.2
+    "percent_owned": 24.9
   },
   {
     "fteam_id": 11,
@@ -547,7 +547,7 @@
     "season_proj": 34.5,
     "wk1_proj": 18.3,
     "is_starter": true,
-    "percent_owned": 93.2
+    "percent_owned": 93.4
   },
   {
     "fteam_id": 11,
@@ -558,7 +558,7 @@
     "season_proj": 30.1,
     "wk1_proj": 15.8,
     "is_starter": true,
-    "percent_owned": 97.8
+    "percent_owned": 97.9
   },
   {
     "fteam_id": 11,
@@ -569,7 +569,7 @@
     "season_proj": 22.0,
     "wk1_proj": 11.1,
     "is_starter": true,
-    "percent_owned": 95.6
+    "percent_owned": 95.8
   },
   {
     "fteam_id": 11,
@@ -580,7 +580,7 @@
     "season_proj": 16.7,
     "wk1_proj": 7.8,
     "is_starter": false,
-    "percent_owned": 34.2
+    "percent_owned": 34.0
   },
   {
     "fteam_id": 11,
@@ -591,7 +591,7 @@
     "season_proj": 36.7,
     "wk1_proj": 19.2,
     "is_starter": true,
-    "percent_owned": 97.6
+    "percent_owned": 97.9
   },
   {
     "fteam_id": 11,
@@ -599,8 +599,8 @@
     "name": "Mike Evans",
     "pos": "WR",
     "pro": 25,
-    "season_proj": 26.8,
-    "wk1_proj": 13.1,
+    "season_proj": 26.9,
+    "wk1_proj": 13.2,
     "is_starter": true,
     "percent_owned": 91.6
   },
@@ -613,7 +613,7 @@
     "season_proj": 24.9,
     "wk1_proj": 13.7,
     "is_starter": true,
-    "percent_owned": 93.1
+    "percent_owned": 92.9
   },
   {
     "fteam_id": 11,
@@ -624,7 +624,7 @@
     "season_proj": 20.5,
     "wk1_proj": 10.3,
     "is_starter": false,
-    "percent_owned": 77.3
+    "percent_owned": 77.0
   },
   {
     "fteam_id": 11,
@@ -632,10 +632,10 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "pro": 28,
-    "season_proj": 20.5,
-    "wk1_proj": 9.1,
+    "season_proj": 20.7,
+    "wk1_proj": 9.3,
     "is_starter": false,
-    "percent_owned": 84.2
+    "percent_owned": 83.6
   },
   {
     "fteam_id": 11,
@@ -646,7 +646,7 @@
     "season_proj": 22.0,
     "wk1_proj": 11.1,
     "is_starter": true,
-    "percent_owned": 68.5
+    "percent_owned": 68.3
   },
   {
     "fteam_id": 11,
@@ -657,7 +657,7 @@
     "season_proj": 35.6,
     "wk1_proj": 15.7,
     "is_starter": false,
-    "percent_owned": 75.9
+    "percent_owned": 75.7
   },
   {
     "fteam_id": 11,
@@ -668,7 +668,7 @@
     "season_proj": 26.4,
     "wk1_proj": 12.4,
     "is_starter": true,
-    "percent_owned": 97.6
+    "percent_owned": 97.5
   },
   {
     "fteam_id": 11,
@@ -679,7 +679,7 @@
     "season_proj": 18.9,
     "wk1_proj": 9.9,
     "is_starter": false,
-    "percent_owned": 90.1
+    "percent_owned": 89.9
   },
   {
     "fteam_id": 11,
@@ -690,7 +690,7 @@
     "season_proj": 23.2,
     "wk1_proj": 12.6,
     "is_starter": false,
-    "percent_owned": 50.9
+    "percent_owned": 51.8
   },
   {
     "fteam_id": 11,
@@ -701,7 +701,7 @@
     "season_proj": 14.7,
     "wk1_proj": 7.4,
     "is_starter": true,
-    "percent_owned": 62.7
+    "percent_owned": 63.9
   },
   {
     "fteam_id": 12,
@@ -712,7 +712,7 @@
     "season_proj": 20.7,
     "wk1_proj": 10.7,
     "is_starter": false,
-    "percent_owned": 86.6
+    "percent_owned": 87.3
   },
   {
     "fteam_id": 12,
@@ -723,7 +723,7 @@
     "season_proj": 30.9,
     "wk1_proj": 15.3,
     "is_starter": true,
-    "percent_owned": 93.1
+    "percent_owned": 93.0
   },
   {
     "fteam_id": 12,
@@ -734,7 +734,7 @@
     "season_proj": 35.7,
     "wk1_proj": 16.8,
     "is_starter": true,
-    "percent_owned": 91.5
+    "percent_owned": 91.6
   },
   {
     "fteam_id": 12,
@@ -745,7 +745,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 29.2
+    "percent_owned": 29.1
   },
   {
     "fteam_id": 12,
@@ -756,7 +756,7 @@
     "season_proj": 21.2,
     "wk1_proj": 10.0,
     "is_starter": true,
-    "percent_owned": 87.6
+    "percent_owned": 87.3
   },
   {
     "fteam_id": 12,
@@ -786,10 +786,10 @@
     "name": "Vikings D/ST",
     "pos": "D/ST",
     "pro": 16,
-    "season_proj": 12.6,
-    "wk1_proj": 6.6,
+    "season_proj": 10.7,
+    "wk1_proj": 5.0,
     "is_starter": false,
-    "percent_owned": 91.7
+    "percent_owned": 91.3
   },
   {
     "fteam_id": 12,
@@ -800,7 +800,7 @@
     "season_proj": 31.8,
     "wk1_proj": 15.8,
     "is_starter": false,
-    "percent_owned": 90.5
+    "percent_owned": 90.3
   },
   {
     "fteam_id": 12,
@@ -808,10 +808,10 @@
     "name": "Javonte Williams",
     "pos": "RB",
     "pro": 6,
-    "season_proj": 32.0,
-    "wk1_proj": 17.2,
+    "season_proj": 32.5,
+    "wk1_proj": 17.7,
     "is_starter": true,
-    "percent_owned": 98.3
+    "percent_owned": 98.4
   },
   {
     "fteam_id": 12,
@@ -822,7 +822,7 @@
     "season_proj": 22.4,
     "wk1_proj": 10.8,
     "is_starter": true,
-    "percent_owned": 87.7
+    "percent_owned": 87.3
   },
   {
     "fteam_id": 12,
@@ -833,7 +833,7 @@
     "season_proj": 15.1,
     "wk1_proj": 7.2,
     "is_starter": true,
-    "percent_owned": 83.1
+    "percent_owned": 83.5
   },
   {
     "fteam_id": 12,
@@ -844,7 +844,7 @@
     "season_proj": 16.5,
     "wk1_proj": 7.8,
     "is_starter": false,
-    "percent_owned": 36.7
+    "percent_owned": 36.3
   },
   {
     "fteam_id": 12,
@@ -866,7 +866,7 @@
     "season_proj": 21.1,
     "wk1_proj": 11.0,
     "is_starter": false,
-    "percent_owned": 93.8
+    "percent_owned": 93.4
   },
   {
     "fteam_id": 12,
@@ -877,7 +877,7 @@
     "season_proj": 17.0,
     "wk1_proj": 8.1,
     "is_starter": true,
-    "percent_owned": 48.8
+    "percent_owned": 49.2
   },
   {
     "fteam_id": 12,
@@ -899,7 +899,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 57.3
+    "percent_owned": 57.0
   },
   {
     "fteam_id": 13,
@@ -910,7 +910,7 @@
     "season_proj": 16.0,
     "wk1_proj": 8.0,
     "is_starter": false,
-    "percent_owned": 71.7
+    "percent_owned": 71.5
   },
   {
     "fteam_id": 13,
@@ -921,7 +921,7 @@
     "season_proj": 22.3,
     "wk1_proj": 11.8,
     "is_starter": false,
-    "percent_owned": 83.7
+    "percent_owned": 83.6
   },
   {
     "fteam_id": 13,
@@ -929,8 +929,8 @@
     "name": "Brock Purdy",
     "pos": "QB",
     "pro": 25,
-    "season_proj": 45.4,
-    "wk1_proj": 21.9,
+    "season_proj": 45.6,
+    "wk1_proj": 22.2,
     "is_starter": true,
     "percent_owned": 98.8
   },
@@ -940,8 +940,8 @@
     "name": "Tony Pollard",
     "pos": "RB",
     "pro": 10,
-    "season_proj": 33.0,
-    "wk1_proj": 16.1,
+    "season_proj": 33.5,
+    "wk1_proj": 16.7,
     "is_starter": true,
     "percent_owned": 96.7
   },
@@ -954,7 +954,7 @@
     "season_proj": 43.8,
     "wk1_proj": 19.0,
     "is_starter": true,
-    "percent_owned": 99.1
+    "percent_owned": 99.2
   },
   {
     "fteam_id": 13,
@@ -973,10 +973,10 @@
     "name": "Christian McCaffrey",
     "pos": "RB",
     "pro": 25,
-    "season_proj": 44.5,
-    "wk1_proj": 21.8,
+    "season_proj": 22.7,
+    "wk1_proj": 0.0,
     "is_starter": true,
-    "percent_owned": 99.9
+    "percent_owned": 99.7
   },
   {
     "fteam_id": 13,
@@ -998,7 +998,7 @@
     "season_proj": 18.0,
     "wk1_proj": 9.0,
     "is_starter": true,
-    "percent_owned": 75.8
+    "percent_owned": 76.0
   },
   {
     "fteam_id": 13,
@@ -1009,7 +1009,7 @@
     "season_proj": 27.8,
     "wk1_proj": 13.6,
     "is_starter": false,
-    "percent_owned": 62.0
+    "percent_owned": 59.8
   },
   {
     "fteam_id": 13,
@@ -1020,7 +1020,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 75.2
+    "percent_owned": 73.4
   },
   {
     "fteam_id": 13,
@@ -1031,7 +1031,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": true,
-    "percent_owned": 20.3
+    "percent_owned": 19.7
   },
   {
     "fteam_id": 13,
@@ -1042,7 +1042,7 @@
     "season_proj": 12.3,
     "wk1_proj": 5.4,
     "is_starter": false,
-    "percent_owned": 20.2
+    "percent_owned": 19.0
   },
   {
     "fteam_id": 13,
@@ -1053,7 +1053,7 @@
     "season_proj": 28.1,
     "wk1_proj": 13.8,
     "is_starter": false,
-    "percent_owned": 77.0
+    "percent_owned": 78.5
   },
   {
     "fteam_id": 13,
@@ -1064,7 +1064,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 3.5
+    "percent_owned": 3.2
   },
   {
     "fteam_id": 13,
@@ -1072,10 +1072,10 @@
     "name": "Browns D/ST",
     "pos": "D/ST",
     "pro": 5,
-    "season_proj": 11.3,
-    "wk1_proj": 6.2,
+    "season_proj": 11.5,
+    "wk1_proj": 6.3,
     "is_starter": true,
-    "percent_owned": 61.3
+    "percent_owned": 61.4
   },
   {
     "fteam_id": 14,
@@ -1097,7 +1097,7 @@
     "season_proj": 23.5,
     "wk1_proj": 13.2,
     "is_starter": false,
-    "percent_owned": 83.5
+    "percent_owned": 84.2
   },
   {
     "fteam_id": 14,
@@ -1119,7 +1119,7 @@
     "season_proj": 23.1,
     "wk1_proj": 12.2,
     "is_starter": false,
-    "percent_owned": 89.7
+    "percent_owned": 89.6
   },
   {
     "fteam_id": 14,
@@ -1130,7 +1130,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 37.8
+    "percent_owned": 37.7
   },
   {
     "fteam_id": 14,
@@ -1152,7 +1152,7 @@
     "season_proj": 21.9,
     "wk1_proj": 10.7,
     "is_starter": false,
-    "percent_owned": 82.8
+    "percent_owned": 82.7
   },
   {
     "fteam_id": 14,
@@ -1163,7 +1163,7 @@
     "season_proj": 28.0,
     "wk1_proj": 13.8,
     "is_starter": true,
-    "percent_owned": 75.0
+    "percent_owned": 75.6
   },
   {
     "fteam_id": 14,
@@ -1174,7 +1174,7 @@
     "season_proj": 22.3,
     "wk1_proj": 11.8,
     "is_starter": false,
-    "percent_owned": 66.7
+    "percent_owned": 66.3
   },
   {
     "fteam_id": 14,
@@ -1185,7 +1185,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": true,
-    "percent_owned": 51.2
+    "percent_owned": 50.7
   },
   {
     "fteam_id": 14,
@@ -1196,7 +1196,7 @@
     "season_proj": 26.6,
     "wk1_proj": 13.1,
     "is_starter": false,
-    "percent_owned": 83.7
+    "percent_owned": 83.8
   },
   {
     "fteam_id": 14,
@@ -1204,10 +1204,10 @@
     "name": "George Pickens",
     "pos": "WR",
     "pro": 6,
-    "season_proj": 32.1,
-    "wk1_proj": 16.2,
+    "season_proj": 35.9,
+    "wk1_proj": 19.9,
     "is_starter": true,
-    "percent_owned": 98.5
+    "percent_owned": 98.6
   },
   {
     "fteam_id": 14,
@@ -1215,10 +1215,10 @@
     "name": "Omar Cooper Jr.",
     "pos": "WR",
     "pro": 20,
-    "season_proj": 13.3,
-    "wk1_proj": 6.1,
+    "season_proj": 13.9,
+    "wk1_proj": 6.7,
     "is_starter": false,
-    "percent_owned": 20.2
+    "percent_owned": 20.1
   },
   {
     "fteam_id": 14,
@@ -1229,7 +1229,7 @@
     "season_proj": 19.3,
     "wk1_proj": 9.6,
     "is_starter": true,
-    "percent_owned": 83.1
+    "percent_owned": 83.3
   },
   {
     "fteam_id": 14,
@@ -1240,7 +1240,7 @@
     "season_proj": 14.1,
     "wk1_proj": 8.0,
     "is_starter": true,
-    "percent_owned": 62.9
+    "percent_owned": 62.5
   },
   {
     "fteam_id": 14,
@@ -1251,7 +1251,7 @@
     "season_proj": 9.7,
     "wk1_proj": 3.6,
     "is_starter": true,
-    "percent_owned": 46.7
+    "percent_owned": 45.8
   },
   {
     "fteam_id": 14,
@@ -1262,7 +1262,7 @@
     "season_proj": 29.2,
     "wk1_proj": 15.2,
     "is_starter": true,
-    "percent_owned": 42.0
+    "percent_owned": 40.7
   },
   {
     "fteam_id": 15,
@@ -1284,7 +1284,7 @@
     "season_proj": 32.0,
     "wk1_proj": 17.5,
     "is_starter": true,
-    "percent_owned": 99.8
+    "percent_owned": 99.9
   },
   {
     "fteam_id": 15,
@@ -1317,18 +1317,7 @@
     "season_proj": 25.7,
     "wk1_proj": 9.6,
     "is_starter": false,
-    "percent_owned": 73.3
-  },
-  {
-    "fteam_id": 15,
-    "fteam": "You let me in now you pay ",
-    "name": "Chase Brown",
-    "pos": "RB",
-    "pro": 4,
-    "season_proj": 26.2,
-    "wk1_proj": 13.0,
-    "is_starter": true,
-    "percent_owned": 96.2
+    "percent_owned": 73.1
   },
   {
     "fteam_id": 15,
@@ -1336,10 +1325,10 @@
     "name": "Braelon Allen",
     "pos": "RB",
     "pro": 20,
-    "season_proj": 21.6,
-    "wk1_proj": 10.5,
+    "season_proj": 21.9,
+    "wk1_proj": 10.9,
     "is_starter": false,
-    "percent_owned": 69.2
+    "percent_owned": 69.3
   },
   {
     "fteam_id": 15,
@@ -1361,7 +1350,7 @@
     "season_proj": 20.9,
     "wk1_proj": 10.3,
     "is_starter": false,
-    "percent_owned": 80.9
+    "percent_owned": 80.8
   },
   {
     "fteam_id": 15,
@@ -1372,7 +1361,7 @@
     "season_proj": 35.3,
     "wk1_proj": 18.2,
     "is_starter": true,
-    "percent_owned": 99.6
+    "percent_owned": 99.7
   },
   {
     "fteam_id": 15,
@@ -1383,7 +1372,7 @@
     "season_proj": 23.5,
     "wk1_proj": 11.8,
     "is_starter": true,
-    "percent_owned": 77.6
+    "percent_owned": 78.0
   },
   {
     "fteam_id": 15,
@@ -1394,29 +1383,7 @@
     "season_proj": 36.0,
     "wk1_proj": 17.0,
     "is_starter": true,
-    "percent_owned": 87.2
-  },
-  {
-    "fteam_id": 15,
-    "fteam": "You let me in now you pay ",
-    "name": "Samaje Perine",
-    "pos": "RB",
-    "pro": 4,
-    "season_proj": 17.6,
-    "wk1_proj": 8.7,
-    "is_starter": false,
-    "percent_owned": 39.6
-  },
-  {
-    "fteam_id": 15,
-    "fteam": "You let me in now you pay ",
-    "name": "Brian Robinson Jr.",
-    "pos": "RB",
-    "pro": 1,
-    "season_proj": 10.2,
-    "wk1_proj": 5.2,
-    "is_starter": false,
-    "percent_owned": 35.2
+    "percent_owned": 88.1
   },
   {
     "fteam_id": 15,
@@ -1427,7 +1394,40 @@
     "season_proj": 16.7,
     "wk1_proj": 7.8,
     "is_starter": true,
-    "percent_owned": 83.2
+    "percent_owned": 84.7
+  },
+  {
+    "fteam_id": 15,
+    "fteam": "You let me in now you pay ",
+    "name": "Kaelon Black",
+    "pos": "RB",
+    "pro": 25,
+    "season_proj": 22.7,
+    "wk1_proj": 16.0,
+    "is_starter": true,
+    "percent_owned": 59.8
+  },
+  {
+    "fteam_id": 15,
+    "fteam": "You let me in now you pay ",
+    "name": "Jarquez Hunter",
+    "pos": "RB",
+    "pro": 0,
+    "season_proj": 0,
+    "wk1_proj": 0,
+    "is_starter": false,
+    "percent_owned": 0.0
+  },
+  {
+    "fteam_id": 15,
+    "fteam": "You let me in now you pay ",
+    "name": "Jarrett Stidham",
+    "pos": "QB",
+    "pro": 7,
+    "season_proj": 0.0,
+    "wk1_proj": 0.0,
+    "is_starter": false,
+    "percent_owned": 0.1
   },
   {
     "fteam_id": 16,
@@ -1438,7 +1438,7 @@
     "season_proj": 36.6,
     "wk1_proj": 18.3,
     "is_starter": true,
-    "percent_owned": 99.8
+    "percent_owned": 99.9
   },
   {
     "fteam_id": 16,
@@ -1446,8 +1446,8 @@
     "name": "CeeDee Lamb",
     "pos": "WR",
     "pro": 6,
-    "season_proj": 38.7,
-    "wk1_proj": 19.5,
+    "season_proj": 19.2,
+    "wk1_proj": 0.0,
     "is_starter": true,
     "percent_owned": 99.8
   },
@@ -1457,10 +1457,10 @@
     "name": "Breece Hall",
     "pos": "RB",
     "pro": 20,
-    "season_proj": 26.1,
-    "wk1_proj": 12.6,
+    "season_proj": 26.6,
+    "wk1_proj": 13.1,
     "is_starter": true,
-    "percent_owned": 92.4
+    "percent_owned": 92.2
   },
   {
     "fteam_id": 16,
@@ -1471,7 +1471,7 @@
     "season_proj": 32.2,
     "wk1_proj": 15.7,
     "is_starter": true,
-    "percent_owned": 91.8
+    "percent_owned": 91.7
   },
   {
     "fteam_id": 16,
@@ -1482,7 +1482,7 @@
     "season_proj": 17.6,
     "wk1_proj": 9.1,
     "is_starter": true,
-    "percent_owned": 80.4
+    "percent_owned": 80.3
   },
   {
     "fteam_id": 16,
@@ -1493,7 +1493,7 @@
     "season_proj": 28.2,
     "wk1_proj": 13.9,
     "is_starter": true,
-    "percent_owned": 95.5
+    "percent_owned": 95.6
   },
   {
     "fteam_id": 16,
@@ -1515,7 +1515,7 @@
     "season_proj": 40.5,
     "wk1_proj": 21.2,
     "is_starter": true,
-    "percent_owned": 94.9
+    "percent_owned": 95.2
   },
   {
     "fteam_id": 16,
@@ -1526,7 +1526,7 @@
     "season_proj": 24.4,
     "wk1_proj": 12.2,
     "is_starter": false,
-    "percent_owned": 93.8
+    "percent_owned": 93.9
   },
   {
     "fteam_id": 16,
@@ -1537,7 +1537,7 @@
     "season_proj": 15.7,
     "wk1_proj": 8.4,
     "is_starter": true,
-    "percent_owned": 78.2
+    "percent_owned": 81.1
   },
   {
     "fteam_id": 16,
@@ -1548,7 +1548,7 @@
     "season_proj": 17.2,
     "wk1_proj": 9.1,
     "is_starter": false,
-    "percent_owned": 55.3
+    "percent_owned": 53.8
   },
   {
     "fteam_id": 16,
@@ -1556,10 +1556,10 @@
     "name": "Texans D/ST",
     "pos": "D/ST",
     "pro": 34,
-    "season_proj": 11.7,
+    "season_proj": 11.9,
     "wk1_proj": 4.9,
     "is_starter": false,
-    "percent_owned": 74.8
+    "percent_owned": 72.7
   },
   {
     "fteam_id": 16,
@@ -1570,7 +1570,7 @@
     "season_proj": 17.5,
     "wk1_proj": 9.6,
     "is_starter": false,
-    "percent_owned": 55.6
+    "percent_owned": 55.5
   },
   {
     "fteam_id": 16,
@@ -1581,7 +1581,7 @@
     "season_proj": 9.6,
     "wk1_proj": 4.8,
     "is_starter": false,
-    "percent_owned": 4.0
+    "percent_owned": 3.7
   },
   {
     "fteam_id": 16,
@@ -1592,7 +1592,7 @@
     "season_proj": 30.5,
     "wk1_proj": 16.3,
     "is_starter": true,
-    "percent_owned": 90.4
+    "percent_owned": 90.7
   },
   {
     "fteam_id": 17,
@@ -1614,7 +1614,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 80.9
+    "percent_owned": 79.6
   },
   {
     "fteam_id": 17,
@@ -1625,7 +1625,7 @@
     "season_proj": 0.0,
     "wk1_proj": 0.0,
     "is_starter": false,
-    "percent_owned": 87.3
+    "percent_owned": 86.7
   },
   {
     "fteam_id": 17,
@@ -1658,7 +1658,7 @@
     "season_proj": 22.7,
     "wk1_proj": 12.6,
     "is_starter": true,
-    "percent_owned": 97.2
+    "percent_owned": 96.9
   },
   {
     "fteam_id": 17,
@@ -1674,24 +1674,13 @@
   {
     "fteam_id": 17,
     "fteam": "Jahmyr Gibbs",
-    "name": "Raheim Sanders",
-    "pos": "RB",
-    "pro": 5,
-    "season_proj": 2.7,
-    "wk1_proj": 1.4,
-    "is_starter": false,
-    "percent_owned": 19.5
-  },
-  {
-    "fteam_id": 17,
-    "fteam": "Jahmyr Gibbs",
     "name": "Audric Estime",
     "pos": "RB",
     "pro": 18,
     "season_proj": 20.1,
     "wk1_proj": 10.5,
-    "is_starter": true,
-    "percent_owned": 31.2
+    "is_starter": false,
+    "percent_owned": 32.1
   },
   {
     "fteam_id": 17,
@@ -1699,10 +1688,10 @@
     "name": "Elic Ayomanor",
     "pos": "WR",
     "pro": 10,
-    "season_proj": 14.0,
-    "wk1_proj": 6.9,
+    "season_proj": 16.5,
+    "wk1_proj": 9.4,
     "is_starter": false,
-    "percent_owned": 36.8
+    "percent_owned": 34.7
   },
   {
     "fteam_id": 17,
@@ -1713,7 +1702,7 @@
     "season_proj": 31.2,
     "wk1_proj": 19.2,
     "is_starter": true,
-    "percent_owned": 68.3
+    "percent_owned": 69.7
   },
   {
     "fteam_id": 17,
@@ -1724,18 +1713,7 @@
     "season_proj": 18.3,
     "wk1_proj": 9.5,
     "is_starter": true,
-    "percent_owned": 58.5
-  },
-  {
-    "fteam_id": 17,
-    "fteam": "Jahmyr Gibbs",
-    "name": "Marvin Harrison Jr.",
-    "pos": "WR",
-    "pro": 34,
-    "season_proj": 20.9,
-    "wk1_proj": 9.8,
-    "is_starter": false,
-    "percent_owned": 54.5
+    "percent_owned": 59.1
   },
   {
     "fteam_id": 17,
@@ -1746,7 +1724,7 @@
     "season_proj": 24.4,
     "wk1_proj": 12.2,
     "is_starter": false,
-    "percent_owned": 44.8
+    "percent_owned": 46.3
   },
   {
     "fteam_id": 17,
@@ -1754,10 +1732,10 @@
     "name": "Antonio Williams",
     "pos": "WR",
     "pro": 28,
-    "season_proj": 24.0,
-    "wk1_proj": 10.8,
-    "is_starter": false,
-    "percent_owned": 34.2
+    "season_proj": 24.1,
+    "wk1_proj": 11.0,
+    "is_starter": true,
+    "percent_owned": 36.7
   },
   {
     "fteam_id": 17,
@@ -1768,7 +1746,7 @@
     "season_proj": 15.0,
     "wk1_proj": 7.4,
     "is_starter": true,
-    "percent_owned": 66.2
+    "percent_owned": 67.6
   },
   {
     "fteam_id": 17,
@@ -1779,6 +1757,28 @@
     "season_proj": 19.0,
     "wk1_proj": 9.9,
     "is_starter": false,
-    "percent_owned": 9.2
+    "percent_owned": 11.1
+  },
+  {
+    "fteam_id": 17,
+    "fteam": "Jahmyr Gibbs",
+    "name": "Emari Demercado",
+    "pos": "RB",
+    "pro": 34,
+    "season_proj": 17.9,
+    "wk1_proj": 8.3,
+    "is_starter": false,
+    "percent_owned": 3.3
+  },
+  {
+    "fteam_id": 17,
+    "fteam": "Jahmyr Gibbs",
+    "name": "Sione Vaki",
+    "pos": "RB",
+    "pro": 8,
+    "season_proj": 5.4,
+    "wk1_proj": 2.7,
+    "is_starter": false,
+    "percent_owned": 17.2
   }
 ]

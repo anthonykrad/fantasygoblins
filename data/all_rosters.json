@@ -73,8 +73,8 @@
     "pos": "WR",
     "pro": "TEN",
     "slot": "BE",
-    "status": "QUESTIONABLE",
-    "injured": false
+    "status": "OUT",
+    "injured": true
   },
   {
     "fteam": "IM HIM",
@@ -271,7 +271,7 @@
     "pos": "WR",
     "pro": "CLE",
     "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -380,7 +380,7 @@
     "name": "Travis Etienne Jr.",
     "pos": "RB",
     "pro": "NO",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -413,7 +413,7 @@
     "name": "Jordan Love",
     "pos": "QB",
     "pro": "GB",
-    "slot": "BE",
+    "slot": "QB",
     "status": "ACTIVE",
     "injured": false
   },
@@ -479,7 +479,7 @@
     "name": "Tetairoa McMillan",
     "pos": "WR",
     "pro": "CAR",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -490,7 +490,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "pro": "JAX",
-    "slot": "QB",
+    "slot": "BE",
     "status": "ACTIVE",
     "injured": false
   },
@@ -722,7 +722,7 @@
     "pos": "RB",
     "pro": "GB",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -975,7 +975,7 @@
     "pos": "RB",
     "pro": "SF",
     "slot": "RB",
-    "status": "ACTIVE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1195,7 +1195,7 @@
     "pos": "RB",
     "pro": "MIA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1322,17 +1322,6 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 4362238,
-    "name": "Chase Brown",
-    "pos": "RB",
-    "pro": "CIN",
-    "slot": "RB/WR",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
     "pid": 4685247,
     "name": "Braelon Allen",
     "pos": "RB",
@@ -1399,34 +1388,45 @@
   {
     "fteam": "You let me in now you pay ",
     "fteam_id": 15,
-    "pid": 3116389,
-    "name": "Samaje Perine",
-    "pos": "RB",
-    "pro": "CIN",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
-    "pid": 4241474,
-    "name": "Brian Robinson Jr.",
-    "pos": "RB",
-    "pro": "ATL",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "You let me in now you pay ",
-    "fteam_id": 15,
     "pid": -16025,
     "name": "49ers D/ST",
     "pos": "D/ST",
     "pro": "SF",
     "slot": "D/ST",
     "status": null,
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": 4696044,
+    "name": "Kaelon Black",
+    "pos": "RB",
+    "pro": "SF",
+    "slot": "RB/WR",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": 4710341,
+    "name": "Jarquez Hunter",
+    "pos": "RB",
+    "pro": "FA",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "You let me in now you pay ",
+    "fteam_id": 15,
+    "pid": 3892775,
+    "name": "Jarrett Stidham",
+    "pos": "QB",
+    "pro": "DEN",
+    "slot": "BE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1448,7 +1448,7 @@
     "pos": "WR",
     "pro": "DAL",
     "slot": "WR",
-    "status": "QUESTIONABLE",
+    "status": "DOUBTFUL",
     "injured": false
   },
   {
@@ -1547,7 +1547,7 @@
     "pos": "RB",
     "pro": "SEA",
     "slot": "BE",
-    "status": "QUESTIONABLE",
+    "status": "ACTIVE",
     "injured": false
   },
   {
@@ -1668,18 +1668,7 @@
     "pos": "RB",
     "pro": "DET",
     "slot": "RB",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Jahmyr Gibbs",
-    "fteam_id": 17,
-    "pid": 4601080,
-    "name": "Raheim Sanders",
-    "pos": "RB",
-    "pro": "CLE",
-    "slot": "BE",
-    "status": "ACTIVE",
+    "status": "QUESTIONABLE",
     "injured": false
   },
   {
@@ -1689,7 +1678,7 @@
     "name": "Audric Estime",
     "pos": "RB",
     "pro": "NO",
-    "slot": "RB/WR",
+    "slot": "BE",
     "status": "QUESTIONABLE",
     "injured": false
   },
@@ -1729,17 +1718,6 @@
   {
     "fteam": "Jahmyr Gibbs",
     "fteam_id": 17,
-    "pid": 4432708,
-    "name": "Marvin Harrison Jr.",
-    "pos": "WR",
-    "pro": "HOU",
-    "slot": "BE",
-    "status": "ACTIVE",
-    "injured": false
-  },
-  {
-    "fteam": "Jahmyr Gibbs",
-    "fteam_id": 17,
     "pid": 4869645,
     "name": "Caleb Douglas",
     "pos": "WR",
@@ -1755,7 +1733,7 @@
     "name": "Antonio Williams",
     "pos": "WR",
     "pro": "WSH",
-    "slot": "BE",
+    "slot": "RB/WR",
     "status": "ACTIVE",
     "injured": false
   },
@@ -1779,6 +1757,28 @@
     "pro": "NYG",
     "slot": "BE",
     "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Jahmyr Gibbs",
+    "fteam_id": 17,
+    "pid": 4362478,
+    "name": "Emari Demercado",
+    "pos": "RB",
+    "pro": "HOU",
+    "slot": "BE",
+    "status": "ACTIVE",
+    "injured": false
+  },
+  {
+    "fteam": "Jahmyr Gibbs",
+    "fteam_id": 17,
+    "pid": 4912274,
+    "name": "Sione Vaki",
+    "pos": "RB",
+    "pro": "DET",
+    "slot": "BE",
+    "status": "QUESTIONABLE",
     "injured": false
   }
 ]
